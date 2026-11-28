@@ -93,3 +93,7 @@ Nov 14 rule about reading the closing line against the piece.
 - Saturday also carries the giveaway winners, which is a separate job: pull
   every comment on the Fri 20 Reel to Fri 27 11:59pm Eastern, drop her own
   and repeats, add her reported Story shares, pick two at random.
+
+## What went up
+
+Sat 28 Nov 6:32pm ET. Instagram Reel https://www.instagram.com/reel/DgTcVRFIFDx/ (media 17918286024537828, `REELS`, shared to feed). Facebook video 3637765806403514. Commit-pinned source 2d7deea. Live caption diffed against `build/caption.txt`: identical. The first publish call timed out at 45s with the container still IN_PROGRESS and published nothing; the retry on the same container with a 150s wait went through, so there is one post.
