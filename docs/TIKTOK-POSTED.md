@@ -171,3 +171,5 @@ satisfied in the mind by sending *a* file. So:
   on TikTok.
 
 Check the filename against the platform before sending, every time.
+| 2026-11-30 | "Giveaway: a Prompt Responsibly hat + my coloring book" — hat giveaway Reel (TikTok cut, ends "on my Instagram") | **handed over** Sat 28 Nov, approved the same day ("Both approved"); to be scheduled for about 9am Mon 30. Last-10 check not possible from here (the ad account has no linked TikTok identity); nothing similar in `docs/TIKTOK-POSTED.md`. Not yet confirmed. |
+| 2026-11-30 | "Every vendor payment, tracked in one sheet. $17 until midnight tonight." — tracker Black Friday Reel (TikTok cut) | **handed over** Sat 28 Nov, approved the same day; to be scheduled for 12:30pm Mon 30. Same last-10 caveat. Not yet confirmed. |
