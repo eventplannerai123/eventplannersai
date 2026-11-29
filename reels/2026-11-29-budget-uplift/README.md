@@ -98,3 +98,7 @@ text reads as a mistake.
 - **TikTok**, hers, at about 9am — different hook, slightly different pacing,
   and a caption that says "Comment BUDGET on my Instagram" because there is
   no bio link there and the automation lives on Instagram.
+
+## What went up
+
+Sun 29 Nov 6:31pm ET. Instagram Reel https://www.instagram.com/reel/DgWA_r9NaPa/ (media 18036588455911679, `REELS`, shared to feed). Facebook video 2930271580689125. Commit-pinned source fb203c4. Live caption diffed against `build/caption.txt`: identical. Carries "Comment BUDGET", ManyChat is paused, so BUDGET comments are answered by hand.
