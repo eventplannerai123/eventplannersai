@@ -37,3 +37,7 @@ files the other connector created.
 **Not yet approved or scheduled.** Goes to her Sun 29 morning with the hat Reel;
 the Mon 30 6:30pm Instagram and Facebook slot needs a one-shot task once she
 approves. Pinterest for Sat 28 posted 6:48am (pins 109, 110).
+
+## What went up
+
+Mon 30 Nov 6:31pm ET. Instagram Reel https://www.instagram.com/reel/DgYlxYchbgQ/ (media 18150930835605867, `REELS`, shared to feed). Facebook video 1089676177430607. Commit-pinned source 641641d. Live caption diffed against `build/caption-instagram.txt`: identical. ManyChat paused, so BUDGET comments are answered by hand.
