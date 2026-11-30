@@ -117,15 +117,17 @@ def rows():
             "Fairhurst", "Gillingham", "Hollingsworth", "Ingleby", "Jarrow",
             "Keating", "Lambourne", "Mottram", "Nithercott", "Oldacre",
             "Pentreath", "Quarrie", "Rushworth", "Standish", "Thirlwell"]
+    # Kept deliberately thin. The first version carried a nut allergy, a late
+    # arrival, a hard-of-hearing note and "sit with the Design team", and the
+    # AI turned each into a flag of its own (a caterer notice, a floor-plan
+    # question, an unidentifiable group). Sahiba's Mon 30 Nov read of that run:
+    # "too many errors found". These notes can all be honoured at any table,
+    # so the only things left to find are the three seeded conflicts.
     SOFT = [
-        "", "", "", "", "",
-        "Prefers a seat near the door",
+        "", "", "", "", "", "", "",
         "Vegetarian",
-        "Joining after the first course",
-        "Would like to sit with the Design team",
-        "Nut allergy",
-        "Hard of hearing — away from the speakers",
         "New starter, happy anywhere",
+        "Happy to sit anywhere",
     ]
     i = 0
     while len(out) < CAPACITY:

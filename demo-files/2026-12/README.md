@@ -30,9 +30,12 @@ often walks straight past the triangle, and the Sep 28 original found a
 fourth of its own — which is the better outcome and worth the voiceover if it
 happens again.
 
-The other 97 rows carry ordinary notes — a seat near the door, a nut allergy,
-a new starter — so the three conflicts have to be found rather than being the
-only notes on the page.
+The other rows carry only notes that any table can honour (vegetarian, new
+starter, happy anywhere). **Revised Mon 30 Nov** after her first recording:
+the earlier notes (nut allergy, late arrival, hard of hearing, "sit with the
+Design team") each became a flag of their own in ChatGPT's answer, and her read
+was "too many errors found". The live sheet's Note column C24:C121 was rewritten
+to match; the three seeded conflicts are untouched.
 
 ### Two names were changed after the first run
 
