@@ -30,3 +30,7 @@ end card. The band starts at y=250 and clears both the top 12% and the crown.
 Not yet approved or scheduled. Goes to her Sun 29 morning with the tracker Reel;
 12:30pm Instagram and Facebook slot needs a one-shot task once she approves
 (17:30 UTC). First comment from her within 10 minutes of it going up.
+
+## What went up
+
+Mon 30 Nov 12:31pm ET. Instagram Reel https://www.instagram.com/reel/DgX8njvhL0T/ (media 17913332130599047, `REELS`, shared to feed). Facebook video 2341255609766293. Commit-pinned source 84ec64b. Live caption diffed against `build/caption-instagram.txt`: identical. The giveaway closes Fri 4 Dec 11:59pm Eastern; winner announced Sat 5 Dec.
