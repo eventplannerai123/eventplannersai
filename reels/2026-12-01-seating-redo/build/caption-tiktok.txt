@@ -1,0 +1,7 @@
+Stop trusting a seating chart that flags nothing.
+
+120 guests, twelve tables of ten, three notes that can’t all be met. The AI named every one and said what it did about each.
+
+The prompt: "Here’s the guest list for our 120-person company holiday party, with notes on who should and shouldn’t sit together. Build a seating chart for twelve tables of ten that honours every note, as a table with one row per table. Then give me a numbered list of the notes you couldn’t satisfy and why, rather than quietly breaking one."
+
+#aiforeventplanners #eventprofs #eventplanningtips #eventplanner
