@@ -958,6 +958,29 @@ Two honest notes on applying these, from the build they came out of:
   the better frame to open on anyway — it holds the whole prompt, where the
   input box holds only the first few lines.
 
+## Frame every video with what it helps a planner do (her instruction, 2026-12-01)
+
+> "We should be framing all videos moving forward with what this will help XYZ
+> planner do."
+
+Said on the Wed 2 ROI redo, after she heard a voiceover that opened on the
+numbers ("A hundred and sixty-eight guests came...") and then a second one that
+opened on the ask ("I asked ChatGPT: met or not met?") — both told her what the
+AI did and neither said who it was for. Her first note the same hour: "it's not
+getting to the point of what you're asking it to do."
+
+So **the voiceover's FIRST sentence names the planner and the job**: "Reporting
+results to a client?", "Seating a 120-person party?", "Chasing a vendor's late
+deposit?" — the situation a planner is in, then what the AI does for it, then the
+result. The same goes for the caption's first two lines and the TikTok hook. The
+guide's overlay lines (which open on a number or a moment) stay as written; the
+framing goes in the spoken line and the caption, not over the top of them.
+
+Applies to **every Reel and caption from Tue 1 Dec onward**, TikTok and
+Instagram alike, and to the list posts and planner-feelings images only as far as
+a caption line can carry it. It does not retire the 6-second payoff ceiling: the
+framing is a question of a few words, not a preamble.
+
 ## Timing rules
 
 - **Everything is 15-20s from Oct 1.** The October plan sets one target for
