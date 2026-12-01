@@ -589,6 +589,7 @@ empty next page, because a one-page listing proves nothing). `December 1` is
 — checked with `get_file_permissions`, not assumed, because a folder that does
 not inherit it makes the curl route return a sign-in page instead of her file |
 | Dec 2 | `December 2` is `136nDPyecsZ8BEYwrO6lETDAlHGjPtNJy`, made 2026-12-01 under `December` after listing the parent twice (page two empty) and finding only `December 1`. It was due Mon 30 and had been missed. It inherits `anyoneWithLink: reader`, checked on the sheet inside it |
+| Dec 4 | `December 4` is `1C_EnokpcXb1_NcjCwd5Gc6JJeTyKwcp4`, made 2026-12-01 under `December`; it holds the Fri 4 vendor-arrivals sheet |
 | Dec 3 | `December 3` is `12SlcvBCcbjVzN5WgcUiXAMdmE7s3Ms77`, made 2026-12-01 under `December`; it holds the Thu 3 demo doc and the two small-luxuries Trial Reels |
 | Nov 30 | `November 30` is `1QqBWP_5Jv33nM8b93mgw23QpxeyHJYrZ`, made 2026-11-27 for the hat
 footage she films by Sat 28. Searched for it first by parent and title, and

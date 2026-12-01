@@ -97,3 +97,22 @@ harder catch), the schedule needs two tables, 6 iPads and a badge printer there
 all needing power, and every other line matches (access 6:00, setup 2h30 -> ready
 8:30, doors 8:30, keynote 9:00, Wi-Fi, podium wired line).
 
+## `holiday_party_vendor_arrivals.py` — Fri 4 Dec, the setup-times redo
+
+**Holiday Party — Vendor Arrivals**, a Google Sheet in `Reels > December > December 4`
+(folder `1C_EnokpcXb1_NcjCwd5Gc6JJeTyKwcp4`, file `107CJ3KCw7EZ6CymQhe0iqlmIrJquN2K7KI-2eGS_LeY`),
+eight vendors, doors 6:00pm. **Built Tue 1 Dec, a day after its Mon 30 deadline.**
+
+`main()` asserts: only the photo booth is past doors (ready 6:15pm), the florist
+lands exactly on 6:00pm, the DJ has exactly 15 minutes spare (not less than 15,
+so not flagged), and the photo booth and registration share the foyer 5:15-5:30pm.
+
+**The Space column is refined from the guide's.** The guide writes "ballroom"
+for rentals, lighting and the florist, which on its own times puts several
+vendors in the same room at once (rentals and lighting 2:30-3:00; caterer, bar,
+florist and DJ from 4:30). A literal AI reads that as extra overlaps and floods
+the answer — the "too many errors found" she called out on the Mon 30 seating
+take. So the ballroom entries name each vendor's zone (floor, trusses, bar,
+tables, stage, catering stations) and the foyer stays "foyer", so the single real
+overlap is the only one. Times and setup minutes are the guide's, untouched.
+
