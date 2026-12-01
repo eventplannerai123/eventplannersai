@@ -83,3 +83,17 @@ folder did not exist either. Her recording depends on it.
 general ones are asserted free of the other categories' keywords. 63 yes / 12
 no, with nine of the 12 nos on the loud comments and three neutral ones.
 
+## `leadership_forum_beo.py` — Thu 3 Dec, the venue-check Reel
+
+**Leadership Forum — BEO and Production Schedule**, a Google Doc (brand colours,
+two tables) in `Reels > December > December 3` (folder
+`12SlcvBCcbjVzN5WgcUiXAMdmE7s3Ms77`, doc `1ikXCgah_-bmasVCgJ-t0IFfXhtA7x6tQFbeaSYAg_00`).
+Fictional company (Halden Group), venue never named.
+
+**Built Tue 1 Dec, a day after its Mon 30 deadline**, found on the same audit as
+the Wed 2 sheet. `main()` asserts the guide's checks: the BEO has one 8ft
+registration table and says nothing at all about power (a missing line is the
+harder catch), the schedule needs two tables, 6 iPads and a badge printer there
+all needing power, and every other line matches (access 6:00, setup 2h30 -> ready
+8:30, doors 8:30, keynote 9:00, Wi-Fi, podium wired line).
+
