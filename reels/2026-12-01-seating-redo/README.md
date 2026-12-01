@@ -43,3 +43,9 @@ Eryn voiceover, one take each: 17.32s Instagram, 15.80s TikTok. TikTok opens
 on the command hook ("Stop trusting a seating chart that flags nothing.").
 No BUDGET line — a seating piece, not a money one; `make_cards.py` asserts it.
 `make_beats.py` needs `SEAT_SRC` pointing at the recording.
+
+## What went up
+
+- Instagram Reel, Tue 1 Dec 6:31pm Eastern (media_product_type REELS): https://www.instagram.com/reel/DgbKjxqT4Fy/ (id 17951721261069444). Caption diffed against `build/caption-instagram.txt`: identical.
+- Facebook video post id 1977872933619026 (FACEBOOK_CREATE_VIDEO_POST, file_url, same caption). Page feed read before posting: not already live; surfacing in the feed can take several read-backs.
+- Source: commit-pinned 0c9a3e3, 1,541,592 bytes, 200 verified before the container.
