@@ -1,0 +1,9 @@
+Stop reporting the headcount.
+
+168 guests came, the goal was 150, and we still missed it: the goal was 150 from priority accounts, and 121 came. The AI marked it not met, then found what the numbers missed: 14 of the 75 survey comments said the reception was too loud to talk.
+
+The prompt: "Here are the three objectives we agreed before our client appreciation evening, and the results afterwards. Report against each objective in turn — met or not met, with the number — then tell me what the survey comments add that the numbers miss."
+
+Set the success measures before the event. Report against those, not the headcount.
+
+#aiforeventplanners #eventprofs #eventplanningtips #eventplanner
