@@ -1,8 +1,8 @@
 168 guests came. The goal was 150. We still missed it.
 
-The goal wasn’t 150 guests. It was 150 from priority accounts, and 121 came. If nobody writes the measure down before the event, the headcount quietly becomes the measure afterwards.
+For the planner who has to report event results to a client: ask the AI to score each goal, met or not met, before you open the headcount.
 
-The AI didn’t fall for it. It marked that objective not met, then found what the numbers missed: 14 of the 75 survey comments said the reception was too loud to talk.
+The goal wasn’t 150 guests. It was 150 from priority accounts, and 121 came. The AI marked that objective not met, then found what the numbers missed: 14 of the 75 survey comments said the reception was too loud to talk.
 
 AI Prompt: "Here are the three objectives we agreed before our client appreciation evening, and the results afterwards. Report against each objective in turn — met or not met, with the number — then tell me what the survey comments add that the numbers miss."
 

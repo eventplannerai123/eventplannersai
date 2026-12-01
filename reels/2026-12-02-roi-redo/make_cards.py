@@ -30,7 +30,7 @@ P600 = os.path.join(FONTS, "Poppins-600.ttf")
 
 CARDS = {
     "hook-instagram": ("168 guests came.\nThe goal was 150.\nWe still missed it.", 760, 52),
-    "hook-tiktok":    ("Stop reporting\nthe headcount.", 760, 62),
+    "hook-tiktok":    ("Event planners:\nstop reporting\nthe headcount.", 760, 56),
     "end-instagram":  ("Set the success measures\nbefore the event. Report\nagainst those, not\nthe headcount.", 1010, 50),
     "end-tiktok":     ("Set the success measures\nbefore the event. Report\nagainst those, not\nthe headcount.", 1010, 50),
 }

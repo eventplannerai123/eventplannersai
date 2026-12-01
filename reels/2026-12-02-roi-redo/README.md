@@ -5,8 +5,8 @@ one opens on the miss.
 
 | File | | |
 | --- | --- | --- |
-| `roi-redo-instagram.mp4` | 1080x1920, 16.67s | -13.9 LUFS |
-| `roi-redo-tiktok.mp4` | 1080x1920, 16.43s | -14.0 LUFS |
+| `roi-redo-instagram.mp4` | 1080x1920, 19.17s | -14.0 LUFS |
+| `roi-redo-tiktok.mp4` | 1080x1920, 19.00s | -14.0 LUFS |
 
 Built from her Tue 1 Dec recording (Drive `1QJy7ncVpIzjgOUkkFoyZP57p91wu05IP`,
 36s, 1206x2622, in December 2) of the demo sheet `Client Appreciation Evening —
@@ -24,5 +24,5 @@ the headcount.") stands as the end card.
 Freeze frames with a slow push, highlights snapped to the ink by
 `tools/cardkit.fit_highlight`; crop `1206:2144:0:478`. No ad or pop-up in the
 36s. **Never names the employer.** No BUDGET line (not a money piece).
-Eryn voiceover, one take each: 16.67s / 16.43s. `make_beats.py` needs `SEAT_SRC`
+Eryn voiceover, third take (19.15s / 18.99s): the first two opened on the numbers and then on the ask, and she said neither got to the point; her rule of Tue 1 Dec (CLAUDE.md, "Frame every video with what it helps a planner do") then put the planner and the job in the first spoken sentence, "Reporting results to a client? Ask the AI to score each goal: met or not met." TikTok opens "Event planners, stop reporting the headcount." `make_beats.py` needs `SEAT_SRC`
 pointing at the recording (the variable name is inherited from the seating redo).
