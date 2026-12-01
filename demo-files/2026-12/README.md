@@ -116,3 +116,13 @@ take. So the ballroom entries name each vendor's zone (floor, trusses, bar,
 tables, stage, catering stations) and the foyer stays "foyer", so the single real
 overlap is the only one. Times and setup minutes are the guide's, untouched.
 
+
+## conference_site_visit.py — Sun 6 Dec Reel
+
+The venue coordinator's emailed reply to six technology questions for a
+fictional 300-guest conference (Brightwater Summit; venue never named).
+Asserts the guide's split: 2 answered (Wi-Fi, $350 podium hardline), 2 vague
+(100 Mbps shared; "our IT team will be on site"), 2 not answered (corporate
+laptops/firewall; ports/VPN). Google Doc in `December 6`
+(`1Duf7lN31CGnhRDEVuFyZ1j4f1Jyuzvrh`), doc id
+`1yozf100c4E04GbGdJnclCiqrxHADuyMfeqy3LNQQWAE`, anyoneWithLink reader.
