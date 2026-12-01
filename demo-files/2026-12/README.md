@@ -64,3 +64,22 @@ its next page was empty, so nothing existed to collide with.
 `December 1` inherits **`anyoneWithLink: reader`**, checked rather than
 assumed, so a recording she drops in it downloads from here without her
 having to share anything.
+
+## `client_appreciation_evening.py` — Wed 2 Dec, the ROI redo
+
+**Client Appreciation Evening — Objectives and Results**, a Google Sheet in
+`Reels > December > December 2` (folder `136nDPyecsZ8BEYwrO6lETDAlHGjPtNJy`, file
+`1LdPMd8A804GSn8WZsfhDCRGRUy3Bx2ZNIDnNpJNsVxM`), two tabs: "Objectives (agreed
+Sep 1)" and "Results" (the numbers, then 75 survey comments).
+
+**Built Tue 1 Dec, a day and a half late.** The guide's CC line asked for it by
+Mon 30 morning; it was found missing on the Tue 1 audit, and the December 2
+folder did not exist either. Her recording depends on it.
+
+`main()` recomputes and asserts every figure: 168 of 212 registered attended
+(79%), 121 of the 150 priority target (81%) **while 168 > 150** (the trap),
+31 meetings against 25, 63 of 75 yes (84%), and the 75 comments split 14 / 9 /
+6 / 46. The 14 "too loud" comments are worded differently each time and the 46
+general ones are asserted free of the other categories' keywords. 63 yes / 12
+no, with nine of the 12 nos on the loud comments and three neutral ones.
+
