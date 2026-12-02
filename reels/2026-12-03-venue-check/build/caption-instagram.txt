@@ -1,0 +1,9 @@
+Doors at 8:30. Check-in runs on 6 iPads. The BEO has no power at registration.
+
+For the planner walking into a venue for load-in: ask the AI to check the BEO against your schedule before you arrive. The first three things I check are whether AV is here (it takes the longest, so it sets the pace), whether the Wi-Fi works, and whether the venue has put out everything they owe us. This time the BEO had one registration table, not two, and no power for check-in.
+
+AI Prompt: "Here’s the BEO and our production schedule for tomorrow’s forum. Build my first-30-minutes-on-site checklist: AV arrival and setup time, the Wi-Fi details to test, and every item the venue owes us on arrival, in the order I should check them. Flag anything in the two documents that doesn’t match."
+
+Check the BEO against your schedule the night before, not at the registration table. Send this to the planner with a 7am call time this week.
+
+#aiforeventplanners #eventprofs #eventplanningtips #eventplanner #corporateevents
