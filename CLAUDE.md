@@ -93,6 +93,12 @@ She asked for this twice, so it is a rule, not a preference.
   through a one-shot task and needs nothing from her at the time — only the
   approval, which now happens the previous morning.
 
+- **ALWAYS GIVE THE PROMPT when asking her to record a demo** (her instruction,
+  2026-12-02: "always give the prompt"). The recording task is "open the file,
+  paste this prompt", so the prompt goes in the same message, copy-ready, taken
+  verbatim from the guide's "Prompt to paste" line. A task that points her back
+  to the guide for the prompt has not been given to her.
+
 - **End with a clear action list** — hers separated from this session's, with
   dates, **when there is genuinely more than one thing outstanding and she has
   asked for the picture.** Otherwise the last block is one line.
