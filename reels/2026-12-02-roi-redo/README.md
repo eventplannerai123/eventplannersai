@@ -26,3 +26,9 @@ Freeze frames with a slow push, highlights snapped to the ink by
 36s. **Never names the employer.** No BUDGET line (not a money piece).
 Eryn voiceover, third take (19.15s / 18.99s): the first two opened on the numbers and then on the ask, and she said neither got to the point; her rule of Tue 1 Dec (CLAUDE.md, "Frame every video with what it helps a planner do") then put the planner and the job in the first spoken sentence, "Reporting results to a client? Ask the AI to score each goal: met or not met." TikTok opens "Event planners, stop reporting the headcount." `make_beats.py` needs `SEAT_SRC`
 pointing at the recording (the variable name is inherited from the seating redo).
+
+## What went up
+
+- Instagram Reel, Wed 2 Dec 6:31pm Eastern (media_product_type REELS): https://www.instagram.com/reel/DgdvXcIO_Is/ (id 17949676320086293). Caption identical to `build/caption-instagram.txt`.
+- Facebook video post id 900414836463499 (file_url, same caption). Page feed read before posting: not already live.
+- Source: commit-pinned cf5112e, 1,563,018 bytes, 200 verified before the container.
