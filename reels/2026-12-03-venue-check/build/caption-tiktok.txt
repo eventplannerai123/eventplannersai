@@ -1,4 +1,4 @@
-Event planners: here’s how to catch what the BEO missed before load-in.
+Check the BEO against your schedule before load-in.
 
 Give the AI the BEO and your production schedule and ask for your first 30 minutes on site, in order. Mine caught one registration table where I need two, and six iPads and a badge printer with no power.
 

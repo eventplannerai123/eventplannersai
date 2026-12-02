@@ -3,8 +3,9 @@
 Brand palette: lavender #CECBF6 ground, deep purple #3C3489 text, Poppins 600,
 the machinery of the Nov 23 RSVP redo and the Dec 1 seating redo.
 
-The Instagram hook is the guide's own overlay line; TikTok takes a command-style
-one. NO BUDGET line (not a money piece), asserted below.
+The hooks state what the video helps them do (her Wed 2 Dec note: the words on
+screen must pull them in, not only the voice). The guide's number line ("Doors at
+8:30...") moved to the caption's second line. TikTok takes the command-style one. NO BUDGET line (not a money piece), asserted below.
 
 THE END CARD IS THE GUIDE'S TAKEAWAY, UNCHANGED: "Check the BEO against your
 schedule the night before, not at the registration table."
@@ -25,8 +26,8 @@ PURPLE = (60, 52, 137)
 P600 = os.path.join(FONTS, "Poppins-600.ttf")
 
 CARDS = {
-    "hook-instagram": ("Doors at 8:30.\nCheck-in runs on 6 iPads.\nThe BEO has no power\nat registration.", 870, 44),
-    "hook-tiktok":    ("Event planners:\ncheck the BEO\nagainst your schedule.", 870, 52),
+    "hook-instagram": ("How to catch what\nthe BEO missed\nbefore load-in.", 870, 54),
+    "hook-tiktok":    ("Check the BEO against\nyour schedule\nbefore load-in.", 870, 54),
     "end-instagram":  ("Check the BEO against\nyour schedule the night\nbefore, not at the\nregistration table.", 1080, 46),
     "end-tiktok":     ("Check the BEO against\nyour schedule the night\nbefore, not at the\nregistration table.", 1080, 46),
 }

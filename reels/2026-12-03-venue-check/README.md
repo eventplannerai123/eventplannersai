@@ -9,7 +9,7 @@ Built Wed 2 Dec from her recording (Drive `1FhjQQYTxXKE-TsFVQJufpXZKsiT_oQvP`, `
 - **Did we give it a BEO?** Yes: the recording's PDF is the Leadership Forum doc, section 1 "BEO (from the venue)" and section 2 "Production schedule (ours)".
 - **Voice (take 1):** Eryn (`kdnRe2koJdOK4Ovxn2DI`, `eleven_v4`), one take each, IG 18.99s / TikTok 18.29s. First sentence names the planner and the job (her Dec 1 framing rule). Source mp3s in Drive `December 3` (`venue-check-*-eryn.mp3`).
 - **Loudness:** exports measure -13.8 (IG) and -13.9 (TikTok) LUFS, TP -1.3; the limiter caps the gain.
-- **Overlays:** IG hook is the guide's line; TikTok "Event planners: check the BEO against your schedule." End card is the guide's takeaway. No BUDGET line.
+- **Overlays (take 3, her note: the words on screen must pull them in, not only the voice):** IG hook "How to catch what the BEO missed before load-in."; TikTok "Check the BEO against your schedule before load-in." The guide's number line ("Doors at 8:30. Check-in runs on 6 iPads...") moved to the caption's second line. End card is the guide's takeaway. No BUDGET line.
 - **Fictional throughout:** Halden Group, venue never named.
 - Prompt on screen reads exactly as in the guide (straight apostrophes in her typed copy).
 
