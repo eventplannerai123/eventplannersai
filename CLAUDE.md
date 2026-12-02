@@ -99,6 +99,11 @@ She asked for this twice, so it is a rule, not a preference.
   verbatim from the guide's "Prompt to paste" line. A task that points her back
   to the guide for the prompt has not been given to her.
 
+  **And make it easy to copy** (her instruction, 2026-12-02: "make sure the
+  prompt is always easy to copy"). Put it alone in a code block, with no `>`
+  quote marks, no label inside the block and no surrounding quotation marks, so
+  one tap on her phone copies exactly the text to paste and nothing else.
+
 - **End with a clear action list** — hers separated from this session's, with
   dates, **when there is genuinely more than one thing outstanding and she has
   asked for the picture.** Otherwise the last block is one line.
