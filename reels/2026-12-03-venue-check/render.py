@@ -19,17 +19,17 @@ W, H, FPS = 1080, 1920, 30
 PUSH = 1.04
 
 PLAN = {
-    "instagram": [("b0-gaps", 4.60), ("b1-prompt", 3.40),
-                  ("b2-av-wifi", 5.40), ("b3-concern", 5.59)],
-    "tiktok":    [("b0-gaps", 5.00), ("b1-prompt", 3.00),
-                  ("b2-av-wifi", 5.00), ("b3-concern", 5.29)],
+    "instagram": [("b0-gaps", 3.30), ("b1-prompt", 3.70),
+                  ("b2-av-wifi", 5.90), ("b3-concern", 6.82)],
+    "tiktok":    [("b0-gaps", 4.70), ("b1-prompt", 2.90),
+                  ("b2-av-wifi", 5.30), ("b3-concern", 6.51)],
 }
 VO = {"instagram": "venue-check-instagram-eryn.mp3", "tiktok": "venue-check-tiktok-eryn.mp3"}
-TOTAL = {"instagram": 18.99, "tiktok": 18.29}
+TOTAL = {"instagram": 19.72, "tiktok": 19.41}
 HOOK = {"instagram": "hook-instagram", "tiktok": "hook-tiktok"}
 END = {"instagram": "end-instagram", "tiktok": "end-tiktok"}
 END_LEN = {"instagram": 3.0, "tiktok": 2.8}
-GAIN_DB = {"instagram": 12.95, "tiktok": 12.45}
+GAIN_DB = {"instagram": 12.4, "tiktok": 12.3}
 
 
 def windows(plan):

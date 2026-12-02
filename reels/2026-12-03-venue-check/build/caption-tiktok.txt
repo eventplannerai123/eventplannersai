@@ -1,9 +1,9 @@
-Event planners: check the BEO against your schedule before load-in.
+Event planners: here’s how to catch what the BEO missed before load-in.
 
-If you walk into venues for load-in, give the AI the BEO and your production schedule and ask for your first 30 minutes in order. Mine caught one registration table where I need two, and six iPads and a badge printer with no power.
+Give the AI the BEO and your production schedule and ask for your first 30 minutes on site, in order. Mine caught one registration table where I need two, and six iPads and a badge printer with no power.
 
 The prompt: "Here’s the BEO and our production schedule for tomorrow’s forum. Build my first-30-minutes-on-site checklist: AV arrival and setup time, the Wi-Fi details to test, and every item the venue owes us on arrival, in the order I should check them. Flag anything in the two documents that doesn’t match."
 
-Check the BEO against your schedule the night before, not at the registration table.
+Check the BEO against your schedule the night before, not at the registration table. Save this for your next load-in.
 
 #aiforeventplanners #eventprofs #eventplanningtips #eventplanner #corporateevents

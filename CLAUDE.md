@@ -990,6 +990,18 @@ result. The same goes for the caption's first two lines and the TikTok hook. The
 guide's overlay lines (which open on a number or a moment) stay as written; the
 framing goes in the spoken line and the caption, not over the top of them.
 
+**Sharpened Wed 2 Dec: say what it will help them DO, specifically, because
+that is what gets saves** (her words on the Thu 3 venue-check Reel: "opening with
+what the video is going to help them do specifically so we get more saves").
+"Walking into a venue for load-in?" names a situation and was not enough; the
+opening sentence has to be the benefit: "Here's how to catch what the BEO missed
+before load-in." Close the voiceover with "Save this for your next ..." and put
+the same benefit in the caption's second paragraph.
+
+**And say "audio visual", never "AV", in a voiceover** (same day: "the voice over
+is saying a/v weird"). Written out in captions and overlays it reads fine; the
+voice mangles it.
+
 Applies to **every Reel and caption from Tue 1 Dec onward**, TikTok and
 Instagram alike, and to the list posts and planner-feelings images only as far as
 a caption line can carry it. It does not retire the 6-second payoff ceiling: the
