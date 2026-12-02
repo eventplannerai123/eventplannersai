@@ -30,3 +30,9 @@ Wed 2's other post (6:30pm ROI redo) is a voiceover Reel with no bed.
 
 Caption is the guide's own, ending on its question. Hers first comment within
 10 minutes.
+
+## What went up
+
+- Instagram Reel, Wed 2 Dec 12:32pm Eastern (media_product_type REELS, not IMAGE): https://www.instagram.com/reel/DgdGQTQx9jz/ (id 18091828508299089). Caption identical to `build/caption.txt`.
+- Facebook video post id 1170074392384061 (file_url, same caption). Page feed read before posting: not already live.
+- Source: commit-pinned 2dec24b, 407,103 bytes, 200 verified before the container.
