@@ -998,6 +998,15 @@ opening sentence has to be the benefit: "Here's how to catch what the BEO missed
 before load-in." Close the voiceover with "Save this for your next ..." and put
 the same benefit in the caption's second paragraph.
 
+**The words ON SCREEN do the same job, not just the voice** (her note on the
+same Reel, later on Wed 2 Dec: "the words on the screen should pull them into
+what they are about to see"). This reverses the sentence further up that leaves
+the guide's overlay lines as written: where the guide's hook is a number or a
+moment, the on-screen hook becomes the benefit ("How to catch what the BEO
+missed before load-in.") and the guide's line moves to the caption's second
+line. The first two seconds of text and the first sentence of voice say the
+same promise.
+
 **And say "audio visual", never "AV", in a voiceover** (same day: "the voice over
 is saying a/v weird"). Written out in captions and overlays it reads fine; the
 voice mangles it.
