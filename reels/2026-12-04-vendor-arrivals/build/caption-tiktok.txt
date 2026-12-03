@@ -1,0 +1,9 @@
+Check every vendor’s setup time before doors.
+
+Give the AI every vendor’s arrival and setup time and ask who won’t be ready. Mine caught the photo booth finishing at 6:15, the florist finishing at exactly 6:00 with no buffer, and the photo booth and my registration desk setting up in the foyer at the same time.
+
+The prompt: "Here’s every vendor’s arrival time and the setup time they told me, for a holiday party with doors at 6pm. Flag any vendor who won’t be ready by doors, anyone with less than 15 minutes to spare, and anyone setting up in a space someone else is using at the same time. Then draft a short note asking each flagged vendor to join a walk-through this week."
+
+Do the maths before the walk-through, not at doors. Save this for your next holiday party.
+
+#aiforeventplanners #eventprofs #eventplanningtips #eventplanner #holidayparty

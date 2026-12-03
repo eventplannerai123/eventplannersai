@@ -1,0 +1,11 @@
+Catch the vendor who won’t be ready by doors.
+
+Doors at 6. The photo booth needs an hour. It arrives at 5:15.
+
+For the planner with a holiday party this month: give the AI every vendor’s arrival and setup time and ask who won’t be ready before doors. The pros know their setup time down to the minute; the ones who skipped the walk-through find out at doors. Eight vendors, eight arrival times, one prompt: one vendor late, one with no buffer, and two teams in the foyer at once.
+
+AI Prompt: "Here’s every vendor’s arrival time and the setup time they told me, for a holiday party with doors at 6pm. Flag any vendor who won’t be ready by doors, anyone with less than 15 minutes to spare, and anyone setting up in a space someone else is using at the same time. Then draft a short note asking each flagged vendor to join a walk-through this week."
+
+Do the maths before the walk-through, not at doors. Save this for your next holiday party.
+
+#aiforeventplanners #eventprofs #eventplanningtips #eventplanner #holidayparty
