@@ -20,13 +20,13 @@ W, H, FPS = 1080, 1920, 30
 PUSH = 1.04
 
 PLAN = {
-    "instagram": [("b0-questions", 3.30), ("b1-prompt", 4.70),
-                  ("b2-firewall", 6.00), ("b3-assess", 3.55)],
-    "tiktok":    [("b0-questions", 4.50), ("b1-prompt", 4.50),
-                  ("b2-firewall", 5.00), ("b3-assess", 3.79)],
+    "instagram": [("b0-questions", 4.20), ("b1-prompt", 4.90),
+                  ("b2-firewall", 5.20), ("b3-assess", 4.60)],
+    "tiktok":    [("b0-questions", 4.00), ("b1-prompt", 4.30),
+                  ("b2-firewall", 4.00), ("b3-assess", 4.05)],
 }
 VO = {"instagram": "site-visit-instagram-eryn.mp3", "tiktok": "site-visit-tiktok-eryn.mp3"}
-TOTAL = {"instagram": 17.55, "tiktok": 17.79}
+TOTAL = {"instagram": 18.90, "tiktok": 16.35}
 HOOK = {"instagram": "hook-instagram", "tiktok": "hook-tiktok"}
 END = {"instagram": "end-instagram", "tiktok": "end-tiktok"}
 END_LEN = {"instagram": 3.0, "tiktok": 2.8}

@@ -1,4 +1,4 @@
-# Sun 6 Dec — site-visit tech questions (staged, not rendered)
+# Sun 6 Dec — site-visit tech questions
 
 Source: her Dec 3 recording (Drive `1yra0zHCLMPgpwEtdtF4O0tRkEgb_Rz8W`, in `December 6`; not in this repo), run against the
 `conference_site_visit` Google Doc from `demo-files/2026-12`. No pop-up and no ad anywhere in the 39s capture.
@@ -11,4 +11,5 @@ Findings against the guide:
 
 Hooks (benefit-first): IG "Catch the tech questions your venue never answered." / TikTok "Ask the venue these tech questions before you sign." End card = guide's takeaway.
 
-BLOCKED: voiceover (ElevenLabs connector refused, old sign-in). `render.py` TOTAL/PLAN durations are placeholders until the VO is generated. No BUDGET line (not a money piece).
+Voiceover: Eryn (`kdnRe2koJdOK4Ovxn2DI`, `eleven_v4`), generated Thu 3 Dec; IG 18.91s, TikTok 16.35s. Mixes measured -13.9 / -14.0 LUFS, TP -1.2 / -1.3 dBTP.
+Cuts: IG 18.90s, TikTok 16.35s, 1080x1920. No BUDGET line (not a money piece).
