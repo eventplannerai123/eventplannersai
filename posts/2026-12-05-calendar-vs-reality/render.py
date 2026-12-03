@@ -10,10 +10,10 @@ import subprocess
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 IMG = os.path.join(HERE, "slides", "calendar-vs-reality.jpg")
-BED = os.path.join(HERE, "build", "music", "bed-9s.wav")
+BED = os.path.join(HERE, "build", "music", "bed-10s.wav")
 W, H, FPS = 1080, 1920, 30
 HOLD = 10.0
-BED_DB = 0.9
+BED_DB = 0.55
 
 
 def render():
