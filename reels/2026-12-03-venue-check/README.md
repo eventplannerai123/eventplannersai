@@ -14,3 +14,7 @@ Built Wed 2 Dec from her recording (Drive `1FhjQQYTxXKE-TsFVQJufpXZKsiT_oQvP`, `
 - Prompt on screen reads exactly as in the guide (straight apostrophes in her typed copy).
 
 Posting: Thu 3 Dec 6:30pm Instagram + Facebook from a one-shot task after approval; TikTok cut is hers (~9am Thu).
+
+
+## Published
+Instagram (Thu 3 Dec, 6:31pm ET): https://www.instagram.com/reel/DggUIhjy-Lg/ — REELS, is_shared_to_feed true, caption read back matching the file. Facebook: video post id 1505899767579570 (read the Page feed back to confirm it surfaced).
