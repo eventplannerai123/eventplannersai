@@ -1,0 +1,11 @@
+Ask the venue these tech questions before you sign.
+
+300 guests. One livestreamed keynote. The venue never answered the two tech questions that matter.
+
+For the planner heading into a site visit: paste the venue’s answers into the AI and ask which questions they still haven’t actually answered. “Our IT team will be on site” sounds like an answer; it isn’t one. Here the AI flagged the unanswered firewall and corporate-laptop questions as potential showstoppers for the keynote, and drafted the follow-up email.
+
+AI Prompt: "Here are the venue’s answers to my site-visit technology questions for a 300-person conference with a livestreamed keynote. Build the technology section of my site-visit checklist — guest and corporate device access, firewall and port restrictions, bandwidth, wired options, and who to call on the day — and tell me which questions the venue still hasn’t actually answered."
+
+Wi-Fi isn’t the question. Ask if the client’s laptops can get on it. Save this for your next site visit. Full prompt on my Instagram.
+
+#aiforeventplanners #eventprofs #eventplanningtips #eventplanner #sitevisit
