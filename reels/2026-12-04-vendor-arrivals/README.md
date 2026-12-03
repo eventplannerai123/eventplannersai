@@ -1,6 +1,6 @@
 # Fri 4 Dec — doors at 6, the photo booth arrives at 5:15 (setup-times redo, Reel, 6:30pm)
 
-**STATUS: visuals and captions built Thu 3 Dec; the voiceover is BLOCKED.** Her ElevenLabs account was deleted (the connector is refused and elevenlabs.io says "Your account has been deleted"); a restore request was sent to ElevenLabs support Thu 3 Dec. `render.py` is ready: when `build/vo/vendor-arrivals-{instagram,tiktok}-eryn.mp3` exist, set `TOTAL`, `PLAN` durations and `GAIN_DB`, then render.
+**STATUS: ON HOLD (her word, Thu 3 Dec: "hold") until ElevenLabs is restored. Visuals and captions are built; the voiceover is BLOCKED.** She was offered recording the voiceover herself and chose to hold. No Fri 6:30pm posting task exists for this piece; do not create one until the cut is approved. Her ElevenLabs account was deleted (the connector is refused and elevenlabs.io says "Your account has been deleted"); a restore request was sent to ElevenLabs support Thu 3 Dec. `render.py` is ready: when `build/vo/vendor-arrivals-{instagram,tiktok}-eryn.mp3` exist, set `TOTAL`, `PLAN` durations and `GAIN_DB`, then render.
 
 Built from her recording (Drive `1AcuVLyejCOYkDXBEeuxat_a9VD4VU836`, `December 4`, 41 MB, 22.8s, 1206x2622). Not in the repo. No pop-up in this one (scanned at 1s intervals).
 
