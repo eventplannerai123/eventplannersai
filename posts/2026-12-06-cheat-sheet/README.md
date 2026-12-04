@@ -4,6 +4,8 @@ First of the Sunday cheat sheets (Nov 29 rule). One image: four lavender boxes (
 
 **Draft for her to check.** The guide says she checks every number and line before it posts. The items are general practice drafted from the guide's own topic line, not her stories.
 
-**Not built yet: the music bed and the Reel render.** ElevenLabs was refused when this was staged (Fri 4 Dec). The bed must be its own generation (Sun 6's 6:30pm Reel is a voiceover with no bed, so the one-bed-per-day rule holds either way). Then: render 9-10s like `posts/2026-12-04-rules-i-break/render.py`, commit, create the one-shot 12:30pm task (17:30 UTC Sun 6).
+**The cut:** 10.00s, 1080x1920, 30fps, -14.0 LUFS, TP -1.0 dBTP, +faststart. Bed: its own generation (`eleven_music_v2_5`, acoustic guitar, shaker, handclaps; ~900 credits), trimmed from 1.0s with 0.8s/1.2s fades. Instrumental checked both ways: Scribe returned an empty transcript and the spectrogram shows regular transients and no formants. Settings page says "Instrumental: Off", which is the known label quirk, not the check. Raw generation in Drive `December 6` as `cheat-sheet-72h-bed-raw.mp3`. Sun 6's 6:30pm Reel is a voiceover with no bed, so the one-bed-per-day rule holds.
+
+**Posting:** Instagram + Facebook 12:30pm Sun 6, one-shot task. TikTok photo post is hers; slot is 12:30pm (matches Instagram), NOT 9am — 9am Sunday is the site-visit Reel's TikTok.
 
 Caption: "Save this for your next load-in." opening, ends on "Send this to the planner who...", four hashtags, no prompt, no BUDGET.
