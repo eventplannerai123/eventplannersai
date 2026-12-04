@@ -1028,6 +1028,19 @@ any Story line or link-sticker label, keep it to **one short line (about five
 words)** — "Just got engaged?" — and put the rest in the Story's own text overlay,
 not the sticker.
 
+## No two TikToks in the same hour (her instruction, 2026-12-04)
+
+> "why do we have two tik toks going out on the same time on sunday"
+
+On Fri 4 Dec both Sunday hand-overs (the site-visit Reel and the cheat sheet photo
+post) went to her as "about 9am", because the cheat sheet had no TikTok time in
+the guide and the earlier hand-over's wording was copied. Before sending any TikTok
+file, **write down every TikTok already scheduled for that date** and give the new
+one a different slot. Defaults: Reel's cut about 9am; a photo post that mirrors a
+12:30pm Instagram post at 12:30pm; anything else that day about 3pm. A day with
+three (Sunday: Reel, cheat sheet, hook-test winner) gets 9am, 12:30pm and 3pm.
+The guide's Sun 6 and the cheat-sheet lines carry this now.
+
 ## Timing rules
 
 - **Everything is 15-20s from Oct 1.** The October plan sets one target for
