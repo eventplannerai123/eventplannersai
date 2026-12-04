@@ -12,3 +12,6 @@ Built from her recording (Drive `1AcuVLyejCOYkDXBEeuxat_a9VD4VU836`, `December 4
 **ElevenLabs support reply, Thu 3 Dec:** a deleted account can usually be restored within 28 days of deletion; the request was passed to a human teammate; restoration is not guaranteed; if a subscription was cancelled at deletion it will not come back with the restore and must be bought again; do not open a second ticket (reply on the same thread). Nothing to build until the account is back; check the Gmail thread and the connector each morning.
 
 - Loudness of the exports: -13.8 (IG) and -13.9 (TikTok) LUFS, TP -1.3 (limiter-capped). Both exports checked frame by frame: hook, highlights, end card, no pop-up.
+
+## Published
+Instagram (Fri 4 Dec, 6:31pm ET): https://www.instagram.com/reel/Dgi4-sbhA-_/ — REELS, is_shared_to_feed true, caption read back matching the file. Facebook video post id 2193798651221205.
