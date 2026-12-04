@@ -1017,6 +1017,17 @@ Instagram alike, and to the list posts and planner-feelings images only as far a
 a caption line can carry it. It does not retire the 6-second payoff ceiling: the
 framing is a question of a few words, not a preamble.
 
+## Keep Story link text short (her instruction, 2026-12-04)
+
+> "make the link text shorter next time it dosnt let you go to two lines"
+
+Instagram's link sticker text will not wrap onto a second line. On Fri 4 Dec the
+guide's Story text ("Just got engaged? Fifty quiet pages for the loudest season
+of your life.") did not fit, and she had to shorten it herself. So when writing
+any Story line or link-sticker label, keep it to **one short line (about five
+words)** — "Just got engaged?" — and put the rest in the Story's own text overlay,
+not the sticker.
+
 ## Timing rules
 
 - **Everything is 15-20s from Oct 1.** The October plan sets one target for
