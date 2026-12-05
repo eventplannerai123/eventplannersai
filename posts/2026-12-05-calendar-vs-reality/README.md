@@ -11,3 +11,6 @@ Look: deep purple frame, lavender panels, Poppins; the block sits inside 250-144
 ## The cut
 
 10.00s, 1080x1920, 30fps, -14.0 LUFS, TP -0.9, +faststart. The bed is a new generation (`eleven_music_v2_5`, bright electric-piano and walking-bass jazz-pop) from the new ElevenLabs account; instrumental, checked by spectrogram (regular transients, no formants) and by Scribe (empty transcript). First 2.5s ramp up from -27 dB, so the trim starts at 2.6s. Raw generation in Drive `December 5` (`17jY2lLy0oGqykGEOnih4hx40OzugiCWX`, made Thu 3 Dec: the folder did not exist).
+
+## Published
+Instagram (Sat 5 Dec, 6:32pm ET): https://www.instagram.com/reel/Dgld1Xfu0s5/ — REELS, is_shared_to_feed true, caption read back matching the file. Facebook video post id 1018315267403767.
