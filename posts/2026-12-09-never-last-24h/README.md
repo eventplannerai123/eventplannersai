@@ -14,7 +14,9 @@ The guide's topic ("What I'll never do just to make a sale") did not fit a corpo
 
 Look: deep purple ground, lavender boxes, Poppins; block ends y=1366 inside the safe zone. `check()` asserts five lines and no BUDGET, prompt or sales words.
 
+## The cut
+10.00s, 1080x1920, 30fps, about -14.3 LUFS (the bed is peaky, so true peak limits the gain), +faststart. Bed: its own generation (`eleven_music_v2_5`: plucky ukulele, light bass, shaker, finger snaps), trimmed from 1.0s with 0.8s/1.2s fades. Instrumental checked both ways: Scribe returned an empty transcript and the spectrogram shows regular plucked transients with no formants (settings page says "Instrumental: Off", the known label quirk). Raw generation in Drive `December 5` as `never-last-24h-bed-raw.mp3` (the Dec 9 folder does not exist yet; move it when it does).
+
 ## Still to do
-- Music bed (own generation, never shared with another post that day) and the 10s Reel render: copy `posts/2026-12-04-rules-i-break/render.py` pattern.
-- Send her the image and caption Tue 8 Dec morning with the TikTok hand-over; create the one-shot 12:30pm task (17:30 UTC Wed 9) once approved.
-- Guide's topic line for Wed 9 still says "What I'll never do just to make a sale": update it.
+- Send her the image and caption Tue 8 Dec morning with the TikTok hand-over (photo post 12:30pm Wed 9, not 9am); create the one-shot 12:30pm task (17:30 UTC Wed 9) once approved.
+- Guide's Wed 9 topic line still says "What I'll never do just to make a sale": update it.
