@@ -20,3 +20,6 @@ Look: deep purple ground, lavender boxes, Poppins; block ends y=1366 inside the 
 ## Still to do
 - Send her the image and caption Tue 8 Dec morning with the TikTok hand-over (photo post 12:30pm Wed 9, not 9am); create the one-shot 12:30pm task (17:30 UTC Wed 9) once approved.
 - Guide's Wed 9 topic line still says "What I'll never do just to make a sale": update it.
+
+## Caption changed Sun 6 Dec (her yes)
+Her Nov 29 rule: every 12:30pm list Reel ends on "Send this to the planner who..." rather than a question. The caption was "...What's on your list?"; it is now "Send this to the planner who still confirms vendors the night before." The one-shot task reads `build/caption.txt` verbatim, so Instagram and Facebook follow automatically. Her TikTok photo post was already scheduled with the old caption; she was given the new text to paste.
