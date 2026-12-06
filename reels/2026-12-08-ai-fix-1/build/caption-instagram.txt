@@ -1,0 +1,13 @@
+How to check any vendor invoice against the contract with AI.
+
+1. Open ChatGPT or Claude.
+2. Upload the signed contract (BEO) and the vendor’s final invoice.
+3. Paste this prompt: "Here’s the signed [BEO / contract / proposal] and the vendor’s final invoice. Compare them line by line. List every charge on the invoice that isn’t in the [BEO] or is billed differently, with the amount and the line it contradicts, then total the difference."
+4. Read what it caught. In my test it flagged $530 of charges the contract never allowed.
+5. Check this yourself: if it flags extra guests, check your door count first. A guarantee is a minimum, not a maximum.
+
+Save this for your next final invoice. Send this to the planner who pays vendor invoices without checking them.
+
+The AI Fix #1. New one every Tuesday and Thursday. Follow for the next.
+
+#aiforeventplanners #eventprofs #eventplanningtips #eventplanner #theaifix
