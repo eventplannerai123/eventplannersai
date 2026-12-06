@@ -10,3 +10,6 @@ Broad tutorial: no event, guest count or date in the title, voiceover or caption
 - No pop-up and no ad in the frames used (only two source beats).
 - `make_reel.py` builds both cuts (needs `AIFIX_SRC` pointing at the recording; `--grab` re-extracts the frames). `build/vo/words.py` holds the ElevenLabs word timings.
 - Captions: `build/caption-instagram.txt`, `build/caption-tiktok.txt` (guide's format: job, numbered steps with the full prompt in step 3, the step-5 check, "Save this for…", "Send this to the planner who…").
+
+## Instagram translation test (Sun 6 Dec; her decision "1": she posts this one herself)
+She scheduled it herself in the Instagram app for 6:30pm Tue 8 Dec with **Translate reel** on and **all 8 languages** selected (the guide said Hindi and Spanish; the app offered 8 and she picked all). Findings from setup: (1) first attempt said the original audio was too low (checked the Original audio slider); (2) at first the app showed only "Translate reel" with no language choice, then offered 8; (3) **no preview of the translations was available**, so nothing could be checked before it goes out; (4) scheduling stayed available with translation on. Measure after: reach and the share of viewers outside the US against the week's other Reels. Facebook runs from `trig_01SCDpweg9dbvcKXU9a39zzj` (Facebook only).
