@@ -29,3 +29,6 @@ Poppins; the block sits inside 250-1440 (last box ends y=1355). **One bed under 
 (a test of the title alone), new: warm plucked guitar, tambourine and a walking
 bass. Instrumental by spectrogram and by Scribe (empty transcript). `check()`
 asserts no BUDGET/prompt/sales words and no snack line.
+
+## Result — FINAL (Sun 6 Dec)
+She reported the 72-hour numbers herself: **B, "12 hours on my feet. Five small luxuries I won't give up." — 233 against A's 8**, and said to mark it final. Winner = B. Its image `slides/small-luxuries-b.jpg` goes to TikTok as a photo post at about 3pm Sun 6 (12:30pm holds the cheat sheet), caption: the title, "Which one would you keep?", hashtags. Still hers to do: tap "Share to everyone" on B in the app.
