@@ -9,3 +9,6 @@ First of the Sunday cheat sheets (Nov 29 rule). One image: four lavender boxes (
 **Posting:** Instagram + Facebook 12:30pm Sun 6, one-shot task. TikTok photo post is hers; slot is 12:30pm (matches Instagram), NOT 9am — 9am Sunday is the site-visit Reel's TikTok.
 
 Caption: "Save this for your next load-in." opening, ends on "Send this to the planner who...", four hashtags, no prompt, no BUDGET.
+
+## Published
+Instagram (Sun 6 Dec, 12:32pm ET): https://www.instagram.com/reel/DgnZfwCPmL-/ — REELS, is_shared_to_feed true, caption read back matching the file. Facebook video post id 1140597012131796. NOTE: her Wed 9 list post and this cheat sheet's caption style follow the Nov 29 'Send this to the planner who...' rule.
