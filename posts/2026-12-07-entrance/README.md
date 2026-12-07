@@ -8,3 +8,8 @@ Image Reel from content bank 16 (her story, Sep 30). Her facts only; no venue na
 - TikTok: the same JPEG as a photo post, about 12:30pm (no 9am TikTok today: nothing was approved Sunday), same caption.
 - Instagram and Facebook: 6:30pm, after approval.
 - Last line (the AI Fix #1 teaser) cut from the image on Dec 7 at her request; the caption keeps its Tomorrow paragraph.
+
+## Live (Mon 7 Dec, 6:32pm)
+- Instagram Reel: https://www.instagram.com/reel/DgqneonO7tc/ (REELS, shared to feed; caption read back and matches build/caption.txt).
+- Facebook video post id 2063148597721434 (Page feed read-back to follow; it can take about 15 minutes to appear).
+- Cut: commit 286b72b007fd3b17392058cfc67b123fe69d90e9, 426,247 bytes.
