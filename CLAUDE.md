@@ -104,6 +104,8 @@ She asked for this twice, so it is a rule, not a preference.
   quote marks, no label inside the block and no surrounding quotation marks, so
   one tap on her phone copies exactly the text to paste and nothing else.
 
+- **Keep INSTRUCTIONS short** (her instruction, 2026-12-07: "keep instructions more concise moving forward"). When telling her to do something, give the action, the time and the file, nothing else: "Post the photo at about 12:30pm today, caption below." No reasons, no background, no second sentence unless she must decide something. Steps are only spelled out for something she has never done.
+
 - **End with a clear action list** — hers separated from this session's, with
   dates, **when there is genuinely more than one thing outstanding and she has
   asked for the picture.** Otherwise the last block is one line.
