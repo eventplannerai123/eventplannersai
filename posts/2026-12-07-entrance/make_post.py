@@ -21,7 +21,7 @@ F = lambda p, s: ImageFont.truetype(p, s)
 M = 72
 HANDLE = "@aiforeventplanners"
 
-HEADLINE = "Told exactly which entrance.\nStill went to the wrong one."
+HEADLINE = "Told them exactly where to go.\nThey still went to\nthe wrong entrance."
 LINES = [
     "The invitation named the event entrance.",
     "Most guests went to the main doors anyway. Nobody reads an invitation twice.",
@@ -47,11 +47,17 @@ def build():
     d = ImageDraw.Draw(img)
     maxw = W - 2 * M
     top, bottom = 250, 1440
-    hf, bf, tf = F(P600, 60), F(P400, 40), F(P400, 32)
-    head = []
-    for l in HEADLINE.split("\n"):
-        head += wrap(d, l, hf, maxw)
-    assert len(head) == 2, head
+    bf, tf = F(P400, 40), F(P400, 32)
+    for px in range(64, 40, -2):
+        hf = F(P600, px)
+        head = []
+        for l in HEADLINE.split("\n"):
+            head += wrap(d, l, hf, maxw)
+        if len(head) == 3:
+            break
+    else:
+        raise SystemExit("headline does not fit")
+    print("headline px", px)
     hs, bs, ts = 74, 56, 46
     blocks = [wrap(d, t, bf, maxw) for t in LINES]
     total = len(head) * hs + 60 + sum(len(b) * bs for b in blocks) + 44 * (len(blocks) - 1) + 70 + ts

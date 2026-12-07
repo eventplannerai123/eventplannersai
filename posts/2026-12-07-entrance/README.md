@@ -1,4 +1,4 @@
-# Mon 7 Dec, 6:30pm — "Told exactly which entrance. Still went to the wrong one."
+# Mon 7 Dec, 6:30pm — "Told them exactly where to go. They still went to the wrong entrance."
 
 Image Reel from content bank 16 (her story, Sep 30). Her facts only; no venue named, no BUDGET line, no prompt.
 
