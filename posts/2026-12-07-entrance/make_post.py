@@ -27,7 +27,7 @@ LINES = [
     "Most guests went to the main doors anyway. Nobody reads an invitation twice.",
     "Two short messages fix it: the day before and the morning of, entrance in the first line.",
 ]
-TEASER = "Tomorrow 6:30pm: The AI Fix #1. Follow for it."
+TEASER = "Tomorrow at 6:30pm, The AI Fix #1: how to check any vendor invoice with AI. Follow so you catch it."
 
 
 def wrap(d, text, font, maxw):
@@ -60,7 +60,8 @@ def build():
     print("headline px", px)
     hs, bs, ts = 74, 56, 46
     blocks = [wrap(d, t, bf, maxw) for t in LINES]
-    total = len(head) * hs + 60 + sum(len(b) * bs for b in blocks) + 44 * (len(blocks) - 1) + 70 + ts
+    tease = wrap(d, TEASER, tf, maxw)
+    total = len(head) * hs + 60 + sum(len(b) * bs for b in blocks) + 44 * (len(blocks) - 1) + 70 + ts * len(tease)
     y = top + (bottom - top - total) // 2
     for l in head:
         d.text((M, y), l, font=hf, fill=WHITE); y += hs
@@ -70,8 +71,9 @@ def build():
             d.text((M, y), l, font=bf, fill=LAVENDER); y += bs
         y += 44
     y += 26
-    d.text((M, y), TEASER, font=tf, fill=WHITE)
-    end = y + ts
+    for l in tease:
+        d.text((M, y), l, font=tf, fill=WHITE); y += ts
+    end = y
     f = F(P400, 24)
     d.text(((W - d.textlength(HANDLE, font=f)) / 2, H - 92), HANDLE, font=f, fill=LAVENDER)
     return img, end
