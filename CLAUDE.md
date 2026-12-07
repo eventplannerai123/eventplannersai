@@ -123,6 +123,41 @@ She asked for this twice, so it is a rule, not a preference.
   later in her day than intended, so re-check anything standing when the clocks
   change.
 
+## The guide changed over the weekend (her message, Mon 7 Dec 2026). THIS SECTION GOVERNS where it disagrees with anything below.
+
+**1. The guide is split by month.**
+
+- The Working Guide (`1x8jXHHNOOl9ipDO5u7ZEfbtiG9ABor_zrEYal56Xtrg`) holds only the **current month's days** (December). Its top now reads: how the guide is written, the daily calendar, **"CURRENT PLAN — rules in force (December)"**, standing rules, content bank, weekly recaps.
+- **"NOVEMBER — the plan (approved Oct 31)" is gone.** Read "CURRENT PLAN — rules in force (December)", the standing rules and the week's day blocks.
+- **Archives**, both in the AI for Event Planners Drive folder (`1sUzhmx2-oM7HeZZ3Z1_e0rlAgFZL7J0p`): "AI for Event Planners — November Archive" `1gpIYBvqlKsSJLPnHvNQV-BcEkN6PZCUqEW__H5mZLyY` and "AI for Event Planners — October Archive" `1DMMuxaPV-qtZRKTbwaruVJEVmOUQEOJVTxuBT0JijbM` (checked 2026-12-07, both readable).
+- **The Sunday recap moves a month's days into its archive after the month ends.** Never move days myself and never add an earlier month's days back into the Working Guide.
+- **The daily audit looks back into the archive** for any day before this month.
+- A guide file read is now about 1.8M characters, not 2.2M, so line indices shifted on Dec 7. **A strike batch built from a read taken minutes earlier landed in the wrong paragraph that day** (a note went into the Sep 29 growth-rules paragraph): read, then batch immediately, then verify text AND style, as already written below.
+
+**2. Pinterest is over and ManyChat is paused.** Pinterest stopped after Tue 1 Dec: the pins up stay up, **post nothing new** and do not run `pinterest/2026-pin-schedule-v7.csv`. ManyChat is paused until there are more buyers: do not check it, do not attach automations, do not send the "browser Claude attaches BUDGET" brief. A guide line that still says "Comment BUDGET" is a contradiction to flag to her, not to build.
+
+**3. How the guide is written** (rule 4 of "How this guide is written", Dec 7). Use it for any day block I write or edit:
+
+- YOU lines are plain step-by-step instructions: what to do, when, where to tap. No internal labels (decision numbers, content bank numbers, file paths, task IDs).
+- Anything viewers see or hear (on-screen text, captions, voiceovers) is in complete sentences a stranger understands the first time.
+- No teasers for other posts. A follow line only names the same post's own series.
+- Plain names: **"test Reel"** (not Trial Reel), **"joint Reel"** (not collab). The Instagram app's own "Trial" toggle may still be named when she has to tap it.
+
+**4. Content decisions in force.**
+
+- **The AI Fix**, Tue and Thu 6:30pm: broad AI tutorials, not tied to a specific event. The first second shows what the post helps with, then the steps one at a time, with a fill-in-the-blank prompt.
+- **Every title has a number or a time** in it, such as hours saved.
+- **Test Reels, three a week (Mon, Wed, Fri):** they copy formats that work in the event-planning niche, trending audio added by her in the app. A test Reel that passes about 200 views is shared to everyone and posted on TikTok.
+- Planner feelings and list Reels keep 12:30pm; the Sunday cheat sheet is 12:30pm.
+- **At most one selling post a week, no consulting posts, no new giveaway until a joint Reel has run.**
+- **She is never on camera.** Voiceovers are always ElevenLabs (Eryn).
+
+**5. The weekly recap runs by itself early Sunday morning** (Saturday to Saturday), pulls live Instagram, TikTok and Gumroad numbers and **writes the next week's days.** Do not write next week's days unless the recap has not done it by Sunday 9am.
+
+**6. Still in force:** one instruction lives on one date only; anything she approves goes to her in the morning; everything goes to both platforms; run `tools/handover.py` before every TikTok hand-over; read the doc right before editing and make all edits in one batch.
+
+**Contradictions found in the guide on 2026-12-07, reported to her, NOT resolved by me** (they are her text): the Posting-time rule still says TikTok "for the rest of November" and "approved the evening before", against the Approval-time rule's morning-a-day-earlier; Growth rule 2 still tells CC to set up a ManyChat "Comment PROMPT" auto-reply; the December line "around Tue 15 Dec, Vendor Payment System Reel 3 … ends Comment BUDGET" needs ManyChat; the list-Reel paragraph still says the caption "ends on a question" while the Nov 29 decision says "Send this to the planner who…"; the Trial Reels heading and several day blocks still say "Trial Reel" against the plain-names rule; the old "Daily Instagram rule (from Oct 12)" still describes a CC carousel every day.
+
 ## The day starts at 6:47am without her (set up 2026-10-25)
 
 She asked for it outright: "how can we set it up so that you start working on
