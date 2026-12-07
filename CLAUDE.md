@@ -152,7 +152,7 @@ She asked for this twice, so it is a rule, not a preference.
 - **At most one selling post a week, no consulting posts, no new giveaway until a joint Reel has run.**
 - **She is never on camera.** Voiceovers are always ElevenLabs (Eryn).
 
-**5. The weekly recap runs by itself early Sunday morning** (Saturday to Saturday), pulls live Instagram, TikTok and Gumroad numbers and **writes the next week's days.** Do not write next week's days unless the recap has not done it by Sunday 9am.
+**5. The weekly recap NO LONGER runs by itself.** She turned the scheduled task (`trig_01Yb3YpfsAF4ArmK6ZviGeiL`, disabled, prompt kept) off on Mon 7 Dec to save usage ("i can just ask on my own on sundays"). She asks for it on Sundays; it covers Saturday to Saturday, pulls live Instagram, TikTok and Gumroad numbers and writes the next week's days (and archives a finished month). The daily task does **not** write next week's days; on a Sunday with no days written for the coming week it says so in one line so she can ask. If she asks this session for the recap, run it from the disabled task's stored prompt.
 
 **6. Still in force:** one instruction lives on one date only; anything she approves goes to her in the morning; everything goes to both platforms; run `tools/handover.py` before every TikTok hand-over; read the doc right before editing and make all edits in one batch.
 
