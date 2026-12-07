@@ -106,6 +106,8 @@ She asked for this twice, so it is a rule, not a preference.
 
 - **Keep INSTRUCTIONS short** (her instruction, 2026-12-07: "keep instructions more concise moving forward"). When telling her to do something, give the action, the time and the file, nothing else: "Post the photo at about 12:30pm today, caption below." No reasons, no background, no second sentence unless she must decide something. Steps are only spelled out for something she has never done.
 
+- **SEND HER A DRAFT FIRST, ALWAYS** (her instruction, 2026-12-07: "send me a draft first always moving forward"). When a piece needs her words or her facts (answers, lists, captions in her voice, anything the guide asks her to "send CC"), write a draft and send that for her to edit or approve. Never ask her to write it from a blank page. The draft is a starting point only: it never states a true moment or quote as hers until she approves it.
+
 - **End with a clear action list** — hers separated from this session's, with
   dates, **when there is genuinely more than one thing outstanding and she has
   asked for the picture.** Otherwise the last block is one line.
