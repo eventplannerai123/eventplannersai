@@ -158,6 +158,8 @@ She asked for this twice, so it is a rule, not a preference.
 
 **Contradictions found in the guide on 2026-12-07, reported to her, NOT resolved by me** (they are her text): the Posting-time rule still says TikTok "for the rest of November" and "approved the evening before", against the Approval-time rule's morning-a-day-earlier; Growth rule 2 still tells CC to set up a ManyChat "Comment PROMPT" auto-reply; the December line "around Tue 15 Dec, Vendor Payment System Reel 3 … ends Comment BUDGET" needs ManyChat; the list-Reel paragraph still says the caption "ends on a question" while the Nov 29 decision says "Send this to the planner who…"; the Trial Reels heading and several day blocks still say "Trial Reel" against the plain-names rule; the old "Daily Instagram rule (from Oct 12)" still describes a CC carousel every day.
 
+**TikTok has a bio link from Mon 7 Dec 2026** (business verification approved; she saw "you can add one now" under Edit profile). The link the guide names for it is `https://aiforeventplanners.gumroad.com/l/epbvxs`. Once she confirms it is added, TikTok captions and cards that said "on my Instagram" say **"link in bio"** instead; Instagram captions are unchanged. Until she confirms, keep "on my Instagram". She is on a TikTok business account now ("Switch to personal account" shows in settings), which is expected.
+
 ## The day starts at 6:47am without her (set up 2026-10-25)
 
 She asked for it outright: "how can we set it up so that you start working on
