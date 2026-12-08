@@ -36,7 +36,7 @@ TOP, BOT = 250, 1200
 
 def grab():
     os.makedirs(BEATS, exist_ok=True)
-    for name, t in (("files-prompt", 0.3), ("result", 16.0)):
+    for name, t in (("files-prompt", 0.3), ("result", 18.5)):
         p = os.path.join(BEATS, name + ".png")
         raw = os.path.join(BEATS, name + "-raw.png")
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", SRC, "-frames:v", "1",
@@ -44,7 +44,7 @@ def grab():
     # Highlights on the result frame, snapped to the real ink (never typed by hand).
     raw = os.path.join(BEATS, "result-raw.png")
     img = Image.open(raw).convert("RGB")
-    for seed, lines in ((325, 2), (1017, 1)):    # "I found 5 vendors with outstanding confirmations." ; "1. Caterer — Final dietary counts"
+    for seed, lines in ((1066, 4),):    # the caterer email: "Just following up ... final dietary counts by [date]?"
         box = cardkit.fit_highlight(raw, seed, lines=lines, pad_y=6, name="result")
         cardkit.draw_highlight(img, box, 230, 1440, "result")
     img.save(os.path.join(BEATS, "result.png"))
@@ -150,12 +150,12 @@ def build_cut(name):
     hook = ("Chase every vendor who hasn't confirmed, in 1 prompt." if name == "instagram"
             else "Stop writing vendor follow-ups one at a time.")
     shots = [
-        screen(head=hook, panel=(base["res"], (30, 250, 1060, 1100)), head_px=66),
+        screen(head=hook, panel=(base["res"], (30, 440, 1050, 1330)), head_px=66),
         big_card(["Use this when:", "you're two weeks out", "and half your vendors", "have gone quiet."], px=60),
         screen(num=1, head="Open ChatGPT or Claude"),
         screen(num=2, head="Upload your vendor list", panel=(base["fp"], (0, 0, 1080, 330))),
         screen(num=3, head="Paste this prompt", panel=(base["fp"], (30, 300, 1050, 900))),
-        screen(num=4, head="Read the emails: one per vendor", panel=(base["res"], (30, 250, 1060, 1100))),
+        screen(num=4, head="Read the emails: one per vendor", panel=(base["res"], (30, 440, 1050, 1330))),
         screen(num=5, head="Check this yourself",
                body=["If a vendor already told you something by phone, AI doesn't know.", "Delete that line before you send."]),
         big_card(["Save this for", "two weeks out."], sub="The AI Fix #2. New one every Tuesday and Thursday. Follow for the next."),
