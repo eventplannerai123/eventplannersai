@@ -5,5 +5,5 @@ Her six lines (see `lines.txt`): the list Reels' look, one image held 10 seconds
 - Image: `slides/trial-signs.jpg` (text block ends y=1392, inside the safe zone). `make_post.py` asserts six lines and no CTA words.
 - Cut: `trial-signs-instagram.mp4`, 10.00s, 1080x1920, 30fps.
 - Caption: `build/caption.txt`. It ends on a "send this" line, not a question (Nov 29 decision).
-- **Instagram only.** A test Reel goes to TikTok only if it passes about 200 views after 72 hours (Sat 12); then it is shared to everyone and posted on TikTok. Facebook is not posted from here for a test Reel unless she says so.
+- **Instagram only.** A test Reel goes to TikTok only if it passes about 200 views after 72 hours (Sat 12); then it is shared to everyone and posted on TikTok. The guide's caption line says "trial, Instagram only", so nothing goes to Facebook from here.
 - Her upload: Wed 9 morning from her phone, Trial on, trending song added. Read after 72 hours.
