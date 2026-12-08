@@ -13,3 +13,8 @@ Broad tutorial: no event, guest count or date in the title, voiceover or caption
 
 ## Instagram translation test (Sun 6 Dec; her decision "1": she posts this one herself)
 She scheduled it herself in the Instagram app for 6:30pm Tue 8 Dec with **Translate reel** on and **all 8 languages** selected (the guide said Hindi and Spanish; the app offered 8 and she picked all). Findings from setup: (1) first attempt said the original audio was too low (checked the Original audio slider); (2) at first the app showed only "Translate reel" with no language choice, then offered 8; (3) **no preview of the translations was available**, so nothing could be checked before it goes out; (4) scheduling stayed available with translation on. Measure after: reach and the share of viewers outside the US against the week's other Reels. Facebook runs from `trig_01SCDpweg9dbvcKXU9a39zzj` (Facebook only).
+
+## Live (Tue 8 Dec, 6:30pm)
+- Instagram (posted by her at 6:30pm, translation test): https://www.instagram.com/reel/DgtMG7fyQNq/ (REELS).
+- Facebook: cross-posted from her Instagram upload 15 seconds later (https://www.facebook.com/reel/1149451337685085/), so the 6:30pm Facebook task correctly posted nothing. Whether Translate reel was on is not visible from the API; ask her.
+- The live caption ends `#eventplanner theaifix` (the # before the last tag was lost in the paste); not editable on a live post.
