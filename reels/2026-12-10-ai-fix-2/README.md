@@ -1,0 +1,14 @@
+# Thu 10 Dec, 6:30pm — THE AI FIX #2: "Chase every vendor who hasn't confirmed, in 1 prompt."
+
+Second AI Reel. Two cuts: Instagram 29.2s, TikTok 28.5s, 1080x1920, about -13.8 / -13.5 LUFS, true peak -1.3. Broad tutorial: no event, guest count or date in the title, voiceover or caption.
+
+- Source: her Tue 8 Dec **phone** recording (Drive `1k4knwSuaqkZA8sMt4ygdWve-t7UpK_VL`, in December 10; not in this repo), 1206x2622, 60fps HEVC, 32s. Crop `1206:2144:0:478`. She sent the guide's "computer" instruction as a phone recording, same as AI Fix #1 (the guide line was corrected to "phone").
+- File on screen: "Vendor Confirmations" (Google Sheet, `demo-files/2026-12/vendor_confirmations.py`; the app attached it as a PDF). Result: 5 vendors with something missing, 3 skipped as fully confirmed (florist, photographer, transport). One email per vendor, each naming the single missing item.
+- Frames: prompt box + PDF tile at 0.3s; answer at 16.0s ("I found 5 vendors…", "1. Caterer — Final dietary counts") with two highlights snapped by `tools/cardkit`. No ad or pop-up in the frames used. The recording also shows a PDF viewer at about 2-12s; not used.
+- Voice: Eryn, `eleven_v4`, 1.12x tempo; word timings straight from ElevenLabs (`build/vo/words.py`). IG opens "Here's how to chase every vendor who hasn't confirmed, in one prompt."; TikTok opens "Stop writing vendor follow-up emails one at a time."
+- Captions: `build/caption-instagram.txt`, `build/caption-tiktok.txt` (TikTok has no bio-link line; the series line names the same series only).
+- Build: `AIFIX_SRC=<recording> python3.13 make_reel.py [--grab] [instagram|tiktok]`.
+
+## Posting plan
+- She posts the Instagram cut herself Thu 10 at 6:30pm with Translate reel on (same as AI Fix #1). Facebook from here at 6:30pm after checking the Page feed.
+- TikTok cut: she schedules for about 12:30pm Thu 10 (guide line).

@@ -1,0 +1,13 @@
+Stop writing vendor follow-up emails one at a time. Chase every vendor who hasn’t confirmed, in 1 prompt.
+
+1. Open ChatGPT or Claude.
+2. Upload your vendor list with what each one has and hasn’t confirmed.
+3. Paste this prompt: "Here’s my vendor list with what each vendor has and hasn’t confirmed. For every vendor with something missing, write a short, friendly follow-up email that names exactly what’s missing and asks for it by [date]. One email per vendor, ready to send. Skip anyone who is fully confirmed."
+4. Read the emails: one per vendor, each naming exactly what’s missing. Anyone fully confirmed is skipped.
+5. Check this yourself: if a vendor already told you something by phone, AI doesn’t know. Delete that line before you send.
+
+Save this for two weeks out. Send this to the planner whose vendors have gone quiet.
+
+The AI Fix #2. New one every Tuesday and Thursday. Follow for the next.
+
+#aiforeventplanners #eventprofs #eventplanningtips #eventplanner #theaifix
