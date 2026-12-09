@@ -23,3 +23,8 @@ Look: deep purple ground, lavender boxes, Poppins; block ends y=1366 inside the 
 
 ## Caption changed Sun 6 Dec (her yes)
 Her Nov 29 rule: every 12:30pm list Reel ends on "Send this to the planner who..." rather than a question. The caption was "...What's on your list?"; it is now "Send this to the planner who still confirms vendors the night before." The one-shot task reads `build/caption.txt` verbatim, so Instagram and Facebook follow automatically. Her TikTok photo post was already scheduled with the old caption; she was given the new text to paste.
+
+## Live (Wed 9 Dec, 12:31pm)
+- Instagram Reel: https://www.instagram.com/reel/DgvHvpxBErI/ (REELS, shared to feed; caption read back and matches build/caption.txt exactly).
+- Facebook video post id 1194455233096198 (Page feed read-back to follow).
+- Cut: commit b53bda1a3da11cc43d2ae587301b05d20a676eb5, 440,755 bytes.
