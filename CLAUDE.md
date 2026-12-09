@@ -1062,6 +1062,12 @@ Instagram alike, and to the list posts and planner-feelings images only as far a
 a caption line can carry it. It does not retire the 6-second payoff ceiling: the
 framing is a question of a few words, not a preamble.
 
+## Make the on-screen ChatGPT panels a little larger (her instruction, 2026-12-09)
+
+> "next time make the dialoge boxes slightly larger but make sure theres enough room to read the captions still"
+
+On THE AI FIX Reels (`reels/2026-12-08-ai-fix-1`, `reels/2026-12-10-ai-fix-2`), the panel that shows the ChatGPT screen (the prompt, the email) is "the dialogue box". From AI Fix #3 on, build it **slightly larger** (about 10%): in `make_reel.py` raise the panel area (`TOP`/`BOT`, currently 250 and 1200) to roughly 235 and 1235 and let the panel scale up with it. **The word-by-word caption pill starts at y=1251 and must stay fully clear**: keep at least 30px between the bottom of the panel and the top of the pill, and still keep everything out of the right 15% (x>918). Check the exported frames for both the panel screens and the caption overlap, not just the preview.
+
 ## Keep Story link text short (her instruction, 2026-12-04)
 
 > "make the link text shorter next time it dosnt let you go to two lines"
