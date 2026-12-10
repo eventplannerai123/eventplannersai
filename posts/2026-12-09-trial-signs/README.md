@@ -7,3 +7,6 @@ Her six lines (see `lines.txt`): the list Reels' look, one image held 10 seconds
 - Caption: `build/caption.txt`. It ends on a "send this" line, not a question (Nov 29 decision).
 - **Instagram only.** A test Reel goes to TikTok only if it passes about 200 views after 72 hours (Sat 12); then it is shared to everyone and posted on TikTok. The guide's caption line says "trial, Instagram only", so nothing goes to Facebook from here.
 - Her upload: Wed 9 morning from her phone, Trial on, trending song added. Read after 72 hours.
+
+## Live as a test Reel (Thu 10 Dec, 9:46am)
+She posted it herself from the app with Trial on. Confirmed from the API: https://www.instagram.com/reel/DgxZqKPRQz_/ (id 18119697434522205, REELS, `is_shared_to_feed: false`, caption matches build/caption.txt). Check views at 72 hours (Mon 14 Dec, about 9:46am); about 200 views or more means share to everyone and post to TikTok.
