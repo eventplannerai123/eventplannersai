@@ -278,6 +278,8 @@ information.
 
 **RE-CHECKED MON 7 DEC 2026, AFTER A FULL WEEK ON SONNET: STAY ON MAX.** Her usage screen read **12% of the weekly limit used, resetting Fri 2:00 AM**, with roughly half the week gone (the week runs Fri 2am to Fri 2am), so the pace is about 25%, not below 10%. Sonnet did not bring usage down; this week also carried heavy building, so the number is not a clean test, but it gives no basis for Pro (a Pro week is about 20% of a Max week). Do not re-ask off these figures. I should have asked for this screenshot on Thu 3 Dec as planned and did not; it was asked on Mon 7 Dec.
 
+**RE-CHECKED THU 10 DEC 2026: STAY ON MAX.** Her usage screen read **19% of the weekly limit at day 7 of 7** (resets Fri 2:00 AM), after the Miami rental watch was deleted. Pro is about a fifth of Max, so 19% is roughly one whole Pro week, right at the ceiling. Do not re-ask off these figures.
+
 **Usage split, Mon 7 Dec 2026:** of the 12%, Claude Code (this session) was 38%, Chats 4% and **Cowork 58%**. The only active Cowork tasks were the weekly content recap and a **daily "Miami Dec-Feb rental price watch" (7:47pm, on her laptop)**, which she **paused and deleted** that day as the likely heavy one. Restarting this session weekly would not help much (it is about 5% of the week). A reminder (`send_later`) fires Thu 10 Dec 8:15am to ask for a fresh usage screenshot and re-answer the Pro question. Do not re-create the rental watch unless she asks.
 
 ## The travel week, as she revised it twice on 2026-10-25
