@@ -12,3 +12,6 @@ Second AI Reel. Two cuts: Instagram 29.2s, TikTok 28.5s, 1080x1920, about -13.8 
 ## Posting plan
 - She posts the Instagram cut herself Thu 10 at 6:30pm with Translate reel on (same as AI Fix #1). Facebook from here at 6:30pm after checking the Page feed.
 - TikTok cut: she schedules for about 12:30pm Thu 10 (guide line).
+
+## Facebook (Thu 10 Dec, 6:30pm)
+Her Instagram post was not up at 6:30pm, so the Facebook task posted: video post id 2612362876241788 (Page feed read-back to follow; it can take about 15 minutes to appear). Her Instagram post is hers, from her phone with Translate reel on; permalink to be added when it is up.
