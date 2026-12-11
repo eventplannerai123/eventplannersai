@@ -18,3 +18,4 @@ Her Instagram post was not up at 6:30pm, so the Facebook task posted: video post
 
 ## Instagram (Fri 11 Dec, 9:53am)
 She posted it herself on Fri 11 (not Thu 6:30pm as planned): https://www.instagram.com/reel/Dgz_PVaK_qm/ (id 17918557782280360, REELS, shared to feed, regular post). It went up with no caption; she was asked to add the caption from build/caption-instagram.txt by editing the post. Whether Translate reel was on is unconfirmed.
+Caption edited in by her and read back: matches build/caption-instagram.txt except the last hashtag reads `theaifix` (no #); Instagram would not let her add the # and she left it (same as AI Fix #1).
