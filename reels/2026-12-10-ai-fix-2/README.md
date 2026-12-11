@@ -15,3 +15,6 @@ Second AI Reel. Two cuts: Instagram 29.2s, TikTok 28.5s, 1080x1920, about -13.8 
 
 ## Facebook (Thu 10 Dec, 6:30pm)
 Her Instagram post was not up at 6:30pm, so the Facebook task posted: video post id 2612362876241788 (Page feed read-back to follow; it can take about 15 minutes to appear). Her Instagram post is hers, from her phone with Translate reel on; permalink to be added when it is up.
+
+## Instagram (Fri 11 Dec, 9:53am)
+She posted it herself on Fri 11 (not Thu 6:30pm as planned): https://www.instagram.com/reel/Dgz_PVaK_qm/ (id 17918557782280360, REELS, shared to feed, regular post). It went up with no caption; she was asked to add the caption from build/caption-instagram.txt by editing the post. Whether Translate reel was on is unconfirmed.
