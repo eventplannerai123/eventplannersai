@@ -123,6 +123,12 @@ She asked for this twice, so it is a rule, not a preference.
   later in her day than intended, so re-check anything standing when the clocks
   change.
 
+## She posts The AI Fix herself, and schedules it in the app (her instruction, 2026-12-10)
+
+> "next time send me the post in the morning and i scan schedule it i believe"
+
+After AI Fix #2 went to her at 6:30pm Thu 10 (the file and caption sent at the slot itself), she said to send it **in the morning** so she can schedule it in Instagram's own scheduler (with Translate reel on). So for each AI Fix (Tue and Thu): send the Instagram file and caption **in the morning of the day** (or earlier, with the approval), not at 6:30pm. The Facebook task still fires at 6:30pm and checks the Page feed first; if her scheduled Instagram post has already cross-posted to the Page, it posts nothing.
+
 ## The guide changed over the weekend (her message, Mon 7 Dec 2026). THIS SECTION GOVERNS where it disagrees with anything below.
 
 **1. The guide is split by month.**
