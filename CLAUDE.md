@@ -129,6 +129,10 @@ She asked for this twice, so it is a rule, not a preference.
 
 After AI Fix #2 went to her at 6:30pm Thu 10 (the file and caption sent at the slot itself), she said to send it **in the morning** so she can schedule it in Instagram's own scheduler (with Translate reel on). So for each AI Fix (Tue and Thu): send the Instagram file and caption **in the morning of the day** (or earlier, with the approval), not at 6:30pm. The Facebook task still fires at 6:30pm and checks the Page feed first; if her scheduled Instagram post has already cross-posted to the Page, it posts nothing.
 
+## EVERY hand-over goes to her in the morning (her instruction, 2026-12-11: "hand things to me in the morning always")
+
+This is the Nov 17 approval rule stated again, and it is wider than approvals: **every file, caption or task she has to act on is sent in the morning**, never at the slot and never in the evening. That includes the AI Fix Instagram file and caption, every TikTok file and its caption (the morning of the day before, so she can schedule it), and the Facebook-only slots' notices. The 6:30pm and 12:30pm posts themselves still run from their one-shot tasks; only what needs her hands goes in the morning. Why it keeps failing: on Thu 10 Dec the AI Fix #2 file and caption were sent at 6:30pm, she posted it the next morning with no caption, and its TikTok had gone to her at 12:30pm the day before and was not confirmed.
+
 ## The guide changed over the weekend (her message, Mon 7 Dec 2026). THIS SECTION GOVERNS where it disagrees with anything below.
 
 **1. The guide is split by month.**
