@@ -1,0 +1,15 @@
+file '/home/user/eventplannersai/posts/2026-12-11-test-reel/build/frames/f0.png'
+duration 1.4
+file '/home/user/eventplannersai/posts/2026-12-11-test-reel/build/frames/f1.png'
+duration 1.3
+file '/home/user/eventplannersai/posts/2026-12-11-test-reel/build/frames/f2.png'
+duration 1.3
+file '/home/user/eventplannersai/posts/2026-12-11-test-reel/build/frames/f3.png'
+duration 1.3
+file '/home/user/eventplannersai/posts/2026-12-11-test-reel/build/frames/f4.png'
+duration 1.3
+file '/home/user/eventplannersai/posts/2026-12-11-test-reel/build/frames/f5.png'
+duration 1.3
+file '/home/user/eventplannersai/posts/2026-12-11-test-reel/build/frames/f6.png'
+duration 2.9
+file '/home/user/eventplannersai/posts/2026-12-11-test-reel/build/frames/f6.png'
