@@ -9,3 +9,9 @@ Planner-life Saturday image Reel (content bank 40), replacing "Calendar vs reali
 **The cut:** `clients-say-instagram.mp4`, 10.00s, 1080x1920, 30fps, about -14.1 LUFS, peak -1.5 dBFS, +faststart. Bed: its own generation (`eleven_music_v2_5`: marimba, pizzicato strings, handclaps, snaps, bouncy bass), trimmed from 1.0s with 0.8s/1.2s fades, +5.2 dB, limiter 0.794. Instrumental checked: Scribe returned an empty transcript; spectrogram shows regular transients. Whether it sounds good was not auditioned. Raw generation in Drive `December 12` as `clients-say-bed-raw.mp3`. Not shared with Sunday's post.
 
 **Posting:** Instagram + Facebook 6:30pm Sat 12 from a one-shot task. TikTok photo post is hers, about 9am... (she approved this morning, so it goes up when she schedules it; nothing else on TikTok Saturday).
+
+## Live (Sat 12 Dec, 6:31pm)
+- Instagram Reel: https://www.instagram.com/reel/Dg3fQVgh_I2/ (id 18028287524937181, REELS, shared to feed; caption read back and matches build/caption.txt character for character).
+- Facebook video post id 1647341349955059 (Page feed read-back to follow; it can take about 15 minutes to appear).
+- Cut: commit 94bef8424e5285ec5d8789899b285bdf92395bfd, 459,392 bytes. Posted by `trig_019yGrbm6BcxjqJfrMpM7jTV`.
+- The guide's Sat 12 block still describes the dropped calendar post, so its posting line was not struck; she said she would update the block.
