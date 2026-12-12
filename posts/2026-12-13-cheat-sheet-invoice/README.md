@@ -5,3 +5,6 @@ Second Sunday cheat sheet (Nov 29 rule). One image: title with the count of line
 **Draft for her to check.** It carries her name as a 17-year planner, so she checks every line. Sources: her Oct 4 fees list (coat check, linens, administrative fee, cake cutting, audio visual) and the AI Fix #1 check (guarantee vs door count). The wording of each line is drafted here, not her words.
 
 **Posting:** Instagram + Facebook 12:30pm Sun 13 as an 8-10s still-image Reel with its own bed, one-shot task after her approval. TikTok photo post is hers at 12:30pm (matches Instagram; nothing else on TikTok Sunday at that hour). Caption: `build/caption.txt`, four hashtags, ends "Send this to the planner who...".
+
+## The cut
+`cheat-sheet-invoice-instagram.mp4`, 10.00s, 1080x1920, 30fps, about -14 LUFS, +faststart. Bed: its own generation (`eleven_music_v2_5`: electric piano chords, plucked ukulele, bouncy bass, light brushed drums), trimmed from 1.0s with 0.8s/1.2s fades, +2.4 dB, about -14.5 LUFS. Instrumental checked: Scribe returned an empty transcript; spectrogram shows regular transients. Whether it sounds good was not auditioned. Raw generation in Drive `December 13` as `cheat-sheet-invoice-bed-raw.mp3`.
