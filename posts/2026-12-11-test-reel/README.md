@@ -13,3 +13,6 @@ She moved load-in to 8:00am and shifted every beat except doors open by two hour
 
 ## Decision (Sun 13 Dec)
 Never posted on Fri 11. She agreed to run it as **Wed 16 Dec's test Reel** ("ok i agree"): it tests a different format (a timed load-in timeline) from Mon 14's rebuilt list ("6 signs you've been planning events too long"). Send it Tue 15 morning so she can schedule it in the app for about 9:30am Wed (reminder set for 8:00am Tue). Instagram only; 72-hour read Sat 19.
+
+## Scheduled (Sun 13 Dec)
+She scheduled it in the Instagram app for about 9:30am Wed 16 Dec with Trial on and a song. Check at 10:15am Wed (reminder set): a new REELS item with `is_shared_to_feed: false`. 72-hour read Sat 19.
