@@ -13,7 +13,7 @@ subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-t", f"{HOLD:.3f}"
                 "-ss", f"{START}", "-t", f"{HOLD:.3f}", "-i", RAW, "-filter_complex",
                 f"[0:v]scale={W}:{H},fps={FPS},setsar=1[v];"
                 f"[1:a]afade=t=in:st=0:d=0.8,afade=t=out:st={HOLD-1.2:.2f}:d=1.2,"
-                f"volume={BED_DB}dB,alimiter=limit=0.794:level=0[a]",
+                f"volume={BED_DB}dB,alimiter=limit=0.708:level=0[a]",
                 "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-profile:v", "high",
                 "-crf", "19", "-pix_fmt", "yuv420p", "-movflags", "+faststart",
                 "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-t", f"{HOLD:.3f}", out], check=True)
