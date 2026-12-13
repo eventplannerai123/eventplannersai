@@ -10,3 +10,6 @@ Her six lines (see `lines.txt`): the list Reels' look, one image held 10 seconds
 
 ## Live as a test Reel (Thu 10 Dec)
 The first upload (9:46am) went up without music, so she deleted it and reposted at 9:49am from the app with Trial on and a trending song. Confirmed from the API: https://www.instagram.com/reel/DgxZ97CRvgY/ (id 18124254269100475, REELS, `is_shared_to_feed: false`, caption matches build/caption.txt). Check views at 72 hours (Sun 13 Dec, about 9:49am; Mon 14 is the working day); about 200 views or more means share to everyone and post to TikTok.
+
+## 72-hour read (Sun 13 Dec, about 1:20pm)
+App "Trial insights" shows **64 views** (her screenshot and figure); the API shows 28 views, 27 reached (the known gap: use the app number for a trial). Under about 200, so it is left as it is: not shared to everyone, not posted on TikTok.
