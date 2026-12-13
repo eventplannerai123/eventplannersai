@@ -30,7 +30,7 @@ TITLE = "Event planner math."
 LINES = [
     ("A 15-minute setup", "45 minutes."),
     ("The final headcount", "version 4."),
-    ("Doors at 7pm", "the first guest at 6:40pm."),
+    ("Doors at 7pm", "the first guest arrives at 6:40pm."),
     ("A “quick call”", "40 minutes."),
     ("Run of show, final", "run of show, final, final 2."),
     ("One small change", "a new floor plan."),
