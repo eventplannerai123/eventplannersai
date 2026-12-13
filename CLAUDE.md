@@ -153,6 +153,10 @@ A test Reel that stays under about 200 views after 72 hours is not left to die: 
 
 She scheduled Mon 14's test Reel ("6 signs you've been planning events too long.") from the Instagram app the evening before, with Trial on: "great news is trial reels can be scheduled in advance". So **send the test Reel the morning before, and she schedules it for about 9:30am** rather than posting it by hand that morning. Still hers, still in-app only: nothing about this lets a trial be published from here. Confirm after the slot from the API (`is_shared_to_feed` false) as before.
 
+## The Dec 15 Vendor Payment System Reel does NOT end on "Comment BUDGET" (her decision, 2026-12-13: "drop it")
+
+She asked whether a BUDGET keyword made sense on a piece about next year's bookings going into the payment tracker (deposits and due dates, not a budget), with ManyChat paused. Decision: **drop the "Comment BUDGET" ending**. The Reel ends on "The tracker is linked in my bio." (TikTok and Instagram, the bio points at the Gumroad tracker). The guide's December plan line is changed to match. This resolves the "Comment BUDGET" contradiction listed in the Dec 7 section for this Reel.
+
 ## The guide changed over the weekend (her message, Mon 7 Dec 2026). THIS SECTION GOVERNS where it disagrees with anything below.
 
 **1. The guide is split by month.**
