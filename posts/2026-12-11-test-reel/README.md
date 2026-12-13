@@ -10,3 +10,6 @@ TO DO Thu 10 morning: DRAFT the timeline for her to edit (never present invented
 She moved load-in to 8:00am and shifted every beat except doors open by two hours (Thu 10 Dec, "load in to 8am and then move everything except doors open up accordingly"): 8:00 load-in, 9:40 truck, 11:00 tables, 1:00pm audio visual check, 3:00pm client walkthrough, 4:00pm doors. The 8:00/9:40 pair is her real Dec 5 story shifted two hours; the other beats are illustrative and she approved them.
 - Cut: `load-in-instagram.mp4`, 10.8s, 1080x1920, 30fps, beats appear one at a time, **silent audio track** (she adds a trending song in the app; the source's "Bam Bam" if available).
 - Caption: `build/caption.txt`. Instagram only; passes about 200 views after 72 hours means share to everyone, then TikTok.
+
+## Decision (Sun 13 Dec)
+Never posted on Fri 11. She agreed to run it as **Wed 16 Dec's test Reel** ("ok i agree"): it tests a different format (a timed load-in timeline) from Mon 14's rebuilt list ("6 signs you've been planning events too long"). Send it Tue 15 morning so she can schedule it in the app for about 9:30am Wed (reminder set for 8:00am Tue). Instagram only; 72-hour read Sat 19.
