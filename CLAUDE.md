@@ -139,6 +139,10 @@ This is the Nov 17 approval rule stated again, and it is wider than approvals: *
 
 A test Reel that stays under about 200 views after 72 hours is not left to die: **rebuild it with a different spin and test it again**, the same list or idea in a new frame (new title, a number or time in it, a new closing line, a different angle for the same audience), and send the draft to her in the morning first (draft-first rule). First case: Wed 9's "17 years planning events. Signs you'd get along with me" got 64 views in the app, and became Mon 14's "6 signs you've been planning events too long." (`posts/2026-12-14-signs-too-long`). Read the app's "Trial insights" number, not only the API's (the app showed 64, the API 28). Log both the first result and the rebuild's in the README, so the recap can compare the spins.
 
+## Test Reels can be scheduled in advance in the app (her find, 2026-12-13)
+
+She scheduled Mon 14's test Reel ("6 signs you've been planning events too long.") from the Instagram app the evening before, with Trial on: "great news is trial reels can be scheduled in advance". So **send the test Reel the morning before, and she schedules it for about 9:30am** rather than posting it by hand that morning. Still hers, still in-app only: nothing about this lets a trial be published from here. Confirm after the slot from the API (`is_shared_to_feed` false) as before.
+
 ## The guide changed over the weekend (her message, Mon 7 Dec 2026). THIS SECTION GOVERNS where it disagrees with anything below.
 
 **1. The guide is split by month.**

@@ -9,3 +9,6 @@ Lines: five from her approved Wed 9 list, reordered so the loading dock leads; t
 - Caption: `build/caption.txt`, ends on a "send this" line, five hashtags.
 - **Instagram only.** Passes about 200 views after 72 hours means share to everyone, then TikTok. Nothing goes to Facebook from here.
 - Her upload: Mon 14 morning from her phone, Trial on, a trending song. Read after 72 hours (Thu 17).
+
+## Scheduled (Sun 13 Dec)
+She scheduled it in the Instagram app for about 9:30am Mon 14 with Trial on and a song ("scheduled ... trial reels can be scheduled in advance"). To confirm after the slot: the API should show a new REELS item with `is_shared_to_feed: false` and this caption; app "Trial insights" at 72 hours (Thu 17).
