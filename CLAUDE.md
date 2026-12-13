@@ -123,6 +123,16 @@ She asked for this twice, so it is a rule, not a preference.
   later in her day than intended, so re-check anything standing when the clocks
   change.
 
+## Every AI Fix opens on a 2-second before-and-after screen (her instruction, 2026-12-13)
+
+> "From now on, every AI Fix opens on a 2-second before-and-after screen."
+
+Standing for every AI Fix (Tue and Thu) from AI Fix #3 on: 0–2s is a before-and-after screen (left: the job the slow way, with its time; right: one prompt, the time it takes, the result), then the "Use this when" line, then the steps. The guide's Tue 15 and Thu 17 blocks already spell each one out.
+
+## Send her one thing at a time to approve (her instruction, 2026-12-13)
+
+When several pieces are ready for approval, send the first, wait for her answer, then send the next. Never a batch of approvals in one message.
+
 ## She posts The AI Fix herself, and schedules it in the app (her instruction, 2026-12-10)
 
 > "next time send me the post in the morning and i scan schedule it i believe"
