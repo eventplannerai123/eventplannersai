@@ -126,3 +126,18 @@ Asserts the guide's split: 2 answered (Wi-Fi, $350 podium hardline), 2 vague
 laptops/firewall; ports/VPN). Google Doc in `December 6`
 (`1Duf7lN31CGnhRDEVuFyZ1j4f1Jyuzvrh`), doc id
 `1yozf100c4E04GbGdJnclCiqrxHADuyMfeqy3LNQQWAE`, anyoneWithLink reader.
+
+## `next_year_vendor_contracts.py` — Tue 15 Dec, THE AI FIX #3
+
+**Next Year Vendor Contracts**, a Google Doc in `Reels > December > December 15`
+(folder `1l4zP2YOjNUOGrdCiqeZkOBivr6v2M1gS`, doc `14gN-fPp_qw5ZyuZ7L2uqfY3Ay3WBfbY1XORqqAEb45w`,
+anyoneWithLink reader, read back after upload). **Built Mon 14 Dec at 6:50am, a day
+after its Sun 13 deadline**, found on the daily audit; she records by 3pm.
+
+Six contracts by role (venue, caterer, florist, photographer, DJ, rentals) for one
+event on Sat 12 Jun 2027, 12 payments, **$45,400** in total. `main()` asserts every
+deposit + balance, the monthly totals (Jan 7,000 / Feb 1,300 / Mar 1,600 / Apr 3,300 /
+May 28,300 / Jun 3,900) and that exactly **two** same-week pairs exist (Jan 18 + 20
+deposits; May 26 + 28 balances) with no other pair within 7 days, so "same week" has
+one reading. The December 15 folder did not exist; created after a title search
+returned nothing.
