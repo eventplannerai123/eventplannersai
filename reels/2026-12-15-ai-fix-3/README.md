@@ -22,3 +22,6 @@ Instagram 28.4s (-14.2 LUFS, true peak -1.7), TikTok 28.6s (-14.2 / -1.7). The w
 ## Posting plan
 - Instagram cut: she schedules it in the app for 6:30pm Tue 15 with Translate reel on. Facebook from here at 6:30pm after
   checking the Page feed. TikTok cut: she posts about 12:30pm Tue 15.
+
+## Instagram (scheduled Mon 14 Dec)
+She approved the Instagram cut Mon 14 ("yes") and **scheduled** it in the app for 6:30pm Tue 15 — her word, "scheduled" (Translate reel on was in the instruction; not confirmed from here). Permalink to be added once it is up; the Facebook task `trig_01RvAy9AUEJfVsiW9f6fxz2m` fires at 6:30pm and checks the Page feed first.
