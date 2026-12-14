@@ -1,0 +1,10 @@
+Vendor payments for next year, set up in 1 prompt.
+
+1. Open ChatGPT or Claude.
+2. Upload next year’s vendor contracts.
+3. Paste this prompt: "Here are my vendor contracts for [year]. Make a table with one row per payment: vendor, amount, due date, and what it’s for (deposit or balance). Sort by due date, total each month, and flag any two payments due in the same week."
+4. Check every amount against the contract.
+
+Save this for when next year’s contracts come in. The ready-made Vendor Payment System is the link in my bio.
+
+#aiforeventplanners #eventprofs #eventplannerlife #eventplanner #eventindustry
