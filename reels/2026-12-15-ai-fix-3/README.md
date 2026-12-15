@@ -25,3 +25,6 @@ Instagram 28.4s (-14.2 LUFS, true peak -1.7), TikTok 28.6s (-14.2 / -1.7). The w
 
 ## Instagram (scheduled Mon 14 Dec)
 She approved the Instagram cut Mon 14 ("yes") and **scheduled** it in the app for 6:30pm Tue 15 — her word, "scheduled" (Translate reel on was in the instruction; not confirmed from here). Permalink to be added once it is up; the Facebook task `trig_01RvAy9AUEJfVsiW9f6fxz2m` fires at 6:30pm and checks the Page feed first.
+
+## What actually happened Tue 15 Dec
+Her scheduled Instagram post went up at **6:30am** (11:30 UTC), not 6:30pm, **with no caption**: https://www.instagram.com/reel/Dg97O7UyY8h/ (id 18034944968688721, REELS, shared to feed). Her Mon test Reel also landed 12 hours off (9:30pm Mon instead of 9:30am), so the AM/PM in the app's scheduler is the likely cause for both. It cross-posted to the Facebook Page at 6:30am with no message (video 4318929288398911); the Facebook task `trig_01RvAy9AUEJfVsiW9f6fxz2m` was **deleted** so it would not post a second copy. She kept the post up and edited the caption in at about 7am; read back, it matches `build/caption-instagram.txt` character for character. The Facebook copy still has no caption (not worth manual time: Facebook is unmeasurable).
