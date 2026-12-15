@@ -1,0 +1,10 @@
+Write the post-event report in 10 minutes.
+
+1. Open ChatGPT or Claude.
+2. Upload your event notes and the survey results.
+3. Paste this prompt: "Here are my notes and the guest survey results from [event]. Write a one-page post-event report: what went well, what to change next time, three numbers from the survey, and a short list of decisions for next year. Keep it plain and under 300 words."
+4. Check every number against the survey.
+
+Save this for your next wrap-up.
+
+#aiforeventplanners #eventprofs #eventplannerlife #eventplanner #eventindustry
