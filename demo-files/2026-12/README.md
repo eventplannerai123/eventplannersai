@@ -141,3 +141,14 @@ May 28,300 / Jun 3,900) and that exactly **two** same-week pairs exist (Jan 18 +
 deposits; May 26 + 28 balances) with no other pair within 7 days, so "same week" has
 one reading. The December 15 folder did not exist; created after a title search
 returned nothing.
+
+## `event_notes_and_survey.py` — Thu 17 Dec, THE AI FIX #4
+
+**Event Notes and Survey**, a Google Doc in `Reels > December > December 17` (folder `1qTMSltTH4l8sJ38K-0lP9wZdQZGVkWQx`,
+doc `17K68suJ4PlSCvkS0t-NssEePKEFwJ-x9-W3Tgtvq15U`, anyoneWithLink reader, read back after upload). **Built Tue 15 Dec**, the day its
+guide line was due; the folder did not exist (title search returned nothing). One generic one-day event, 180 attendees, no name or
+venue: notes from four places (run-of-show margins, texts, a voice memo, emails) plus 40 survey answers.
+
+`main()` asserts: 40 responses (22%), ratings 19/14/4/2/1 so the average is exactly 4.2, 34 yes / 4 maybe / 2 no (85%), best part
+15/12/8/5, one thing to improve 11/9/8/6/6, and that every free-text answer matches exactly one improvement category. The notes carry
+the same facts (registration line, cold room, Wi-Fi drops, 12 vegetarian meals short) and no number that contradicts the survey.
