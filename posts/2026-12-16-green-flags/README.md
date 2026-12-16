@@ -16,3 +16,8 @@ schedule it Tue 15 morning).
   Raw generation in Drive `December 16` as `green-flags-bed-raw.mp3`.
 - Posting: Instagram + Facebook 12:30pm Wed 16 from a one-shot task. TikTok photo post for about 12:30pm Wed 16, scheduled by her.
   Her Story poll is Wed about 1pm. First comment is hers, within 10 minutes of the post.
+
+## Live (Wed 16 Dec, 12:31pm)
+- Instagram: https://www.instagram.com/reel/DhBJPrCh1rT/ (id 18115944755179985, REELS, shared to feed). Caption read back and matches `build/caption.txt` character for character (HEAD equals the 16fbec46 version). Posted from commit `16fbec462b6c85ffd5b714044766106fbff2b9e1`.
+- Facebook: video post id 1141035035597203 (create returned it; Page feed read-back below).
+- Pre-check: neither Instagram nor the Page feed carried it.

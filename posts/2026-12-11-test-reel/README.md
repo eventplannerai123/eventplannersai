@@ -16,3 +16,6 @@ Never posted on Fri 11. She agreed to run it as **Wed 16 Dec's test Reel** ("ok 
 
 ## Scheduled (Sun 13 Dec)
 She scheduled it in the Instagram app for about 9:30am Wed 16 Dec with Trial on and a song. Check at 10:15am Wed (reminder set): a new REELS item with `is_shared_to_feed: false`. 72-hour read Sat 19.
+
+## Posted (Wed 16 Dec, 9:30am)
+Her scheduled test Reel went up at 9:30am Wed 16 as planned (AM this time): https://www.instagram.com/reel/DhA0lluS8Se/ (id 18658308886061272, REELS, `is_shared_to_feed` false, caption starts "Load-in at 8:00am. Doors at 4:00pm."). It cross-posted to the Facebook Page at the same minute with the caption (video 1900100281004671). 72-hour read Sat 19 Dec: use the app's Trial insights number; under about 200 views means rebuild with a new spin.
