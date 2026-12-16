@@ -21,3 +21,6 @@ TikTok 27.2s (-13.9 / -1.7). Broad tutorial: no event type, venue or guest count
 ## Posting plan
 She schedules the Instagram cut in the app for 6:30pm Thu 17 (Translate reel on; check AM/PM: her Dec 14-15 scheduled posts both landed 12 hours off).
 TikTok cut: about 12:30pm Thu 17. Facebook: her in-app post cross-posts; no separate task needed (the Dec 15 one was deleted for that reason).
+
+## Scheduled (Wed 16 Dec)
+She approved the Instagram cut Wed 16 ("approved") and **scheduled** it in the app for 6:30pm Thu 17 — her word, "instagram is scheduled as well" (PM was in the instruction; not confirmed from here, so read it back Thu 6:30pm and check it is not 6:30am). The TikTok cut is scheduled for about 12:30pm Thu 17. No Facebook task: her in-app post cross-posts; read the Page feed Thu evening and the caption read-back on Instagram, since the Tue 15 post went up with no caption.
