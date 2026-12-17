@@ -25,8 +25,8 @@ HANDLE = "@aiforeventplanners"
 HEADLINE = "Two kinds of senior\nstakeholder. Only one\nof them gets a no."
 LINES = [
     "With one, I listen all the way through, then answer the concern underneath the ask.",
-    "With the other, the people whose attendance is the event, there is no no. I move heaven and earth and make it possible.",
-    "Treating that as a negotiation is the mistake.",
+    "With the people the event can\u2019t happen without, I never say no. I move heaven and earth to make it possible.",
+    "Treating their request as a negotiation is the mistake.",
 ]
 TEASER = ""
 
