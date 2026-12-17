@@ -1,4 +1,4 @@
-"""Fri 18 Dec test Reel (Instagram only): "5 event-day emergencies, rated 1 to 10 by how stressed I get."
+"""Fri 18 Dec test Reel (Instagram only): "6 event-day emergencies, rated 1 to 10 by how stressed I get."
 
 Content bank item 47. One image, a title and five rows, each with a stress score in a badge
 (list Reels' look: deep purple ground, lavender boxes, Poppins). THE SCORES ARE HERS TO SET:
@@ -23,7 +23,7 @@ F = lambda p, s: ImageFont.truetype(p, s)
 M = 72
 HANDLE = "@aiforeventplanners"
 
-TITLE = "5 event-day emergencies,\nrated 1 to 10 by how\nstressed I get."
+TITLE = "6 event-day emergencies,\nrated 1 to 10 by how\nstressed I get."
 
 ROWS = [
     ("The cake arrives early.", 2),
@@ -31,23 +31,24 @@ ROWS = [
     ("The speaker\u2019s slides won\u2019t load.", 6),
     ("The caterer is 20 meals short.", 8),
     ("The truck is late.", 9),
+    ("An ambulance needs to be called.", 10),
 ]
 
-PAD_X, PAD_Y, GAP = 38, 28, 22
+PAD_X, PAD_Y, GAP = 38, 22, 18
 RADIUS = 26
-BADGE = 104
-BOX_PX = 40
+BADGE = 92
+BOX_PX = 38
 
 
 def main():
     joined = (TITLE + " " + " ".join(t for t, _ in ROWS)).lower()
     for banned in ("budget", "prompt", "chatgpt", "link in bio", "gumroad", "comment ", "trial"):
         assert banned not in joined, banned
-    assert len(ROWS) == 5 and [s for _, s in ROWS] == sorted(s for _, s in ROWS)
+    assert len(ROWS) == 6 and [s for _, s in ROWS] == sorted(s for _, s in ROWS)
     img = Image.new("RGB", (W, H), PURPLE)
     d = ImageDraw.Draw(img)
-    tf = F(P600, 68)
-    tstep = int(68 * 1.16)
+    tf = F(P600, 62)
+    tstep = int(62 * 1.16)
     bf = F(P400, BOX_PX)
     bstep = int(BOX_PX * 1.34)
     maxw = W - 2 * M
@@ -69,14 +70,14 @@ def main():
     title_lines = TITLE.split("\n")
     for ln in title_lines:
         assert d.textlength(ln, font=tf) <= maxw, ln
-    total = len(title_lines) * tstep + 48 + sum(heights) + GAP * (len(ROWS) - 1)
+    total = len(title_lines) * tstep + 36 + sum(heights) + GAP * (len(ROWS) - 1)
     top, bottom = 250, 1440
     assert total <= bottom - top, total
     y = top + (bottom - top - total) // 2
     for ln in title_lines:
         d.text((M, y), ln, font=tf, fill=WHITE)
         y += tstep
-    y += 48
+    y += 36
     for lines, h, (_, score) in zip(wrapped, heights, ROWS):
         d.rounded_rectangle([M, y, W - M, y + h], radius=RADIUS, fill=LAVENDER)
         ty = y + (h - len(lines) * bstep) // 2 + 2
@@ -86,10 +87,10 @@ def main():
         cx = W - M - PAD_X - BADGE // 2
         cy = y + h // 2
         d.ellipse([cx - BADGE // 2, cy - BADGE // 2, cx + BADGE // 2, cy + BADGE // 2], fill=PURPLE)
-        nf = F(P700, 54)
+        nf = F(P700, 48)
         s = str(score)
         tw = d.textlength(s, font=nf)
-        d.text((cx - tw / 2, cy - 38), s, font=nf, fill=WHITE)
+        d.text((cx - tw / 2, cy - 34), s, font=nf, fill=WHITE)
         y += h + GAP
     end_y = y - GAP
     assert end_y <= 1440, end_y
