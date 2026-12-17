@@ -1,4 +1,4 @@
-# Fri 18 Dec, 12:30pm — "Two kinds of senior stakeholder. Only one of them gets a no." (planner-feelings image Reel)
+# Fri 18 Dec, 12:30pm — "Two kinds of senior stakeholder. One of them usually gets a no." (planner-feelings image Reel)
 
 **DRAFT: goes to her Thu 17 morning for approval; no posting task exists yet.** On Wed 16 she picked option 3 of three drafts ("3"):
 "The people whose attendance is the event don't get a no." Written from content bank 30 (her Oct 15 answer and its follow-up), in her words.

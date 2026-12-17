@@ -1,4 +1,4 @@
-"""Fri 18 Dec, 12:30pm — "Two kinds of senior stakeholder. Only one of them gets a no."
+"""Fri 18 Dec, 12:30pm — "Two kinds of senior stakeholder. One of them usually gets a no."
 
 Planner-feelings image Reel from content bank 30 (her Oct 15 answer and her follow-up that sharpened it): her own
 method, in her own words. No true moment is stated: this is her rule, not a story. Never names a principal, an
@@ -22,7 +22,7 @@ F = lambda p, s: ImageFont.truetype(p, s)
 M = 72
 HANDLE = "@aiforeventplanners"
 
-HEADLINE = "Two kinds of senior\nstakeholder. Only one\nof them gets a no."
+HEADLINE = "Two kinds of senior\nstakeholder. One of them\nusually gets a no."
 LINES = [
     "With one, I listen all the way through, then answer the concern underneath the ask.",
     "With the other, the CEO, the president, the founder, you can\u2019t say no. I move heaven and earth to make it possible.",
