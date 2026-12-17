@@ -1,0 +1,18 @@
+What planners assume vs what the ADA says: 6 accessibility rules every event planner should know.
+
+1. Aides: industry best practice is to admit them free.
+2. No proof of disability required for accessible seats.
+3. Accessible seats can’t cost more than other seats in the same section.
+4. Up to 3 companions can sit next to the accessible seat.
+5. Service dogs: staff can ask only two questions.
+6. Interpreters and captions are generally on the event, not the guest.
+
+Check your own event plan with this prompt:
+
+“Here’s my event plan: [venue, ticketing, registration form, agenda]. Check it against ADA basics for events: accessible entrance and route, restrooms, seating and companion seats, service animal policy, effective communication (captions, interpreters), and a way for guests to request accommodations. List anything missing and how to fix it, and flag anything I should confirm with the venue or a lawyer.”
+
+This is general information, not legal advice. State and local laws can add more.
+
+Save this for your next event plan.
+
+#aiforeventplanners #eventprofs #eventplanner #accessibleevents #eventindustry
