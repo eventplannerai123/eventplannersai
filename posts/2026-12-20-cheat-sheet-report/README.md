@@ -6,3 +6,8 @@ One screen, brand look; six sections from the guide (the numbers, what worked, w
 - Caption: `build/caption.txt` (the guide's; ends on a question).
 - After approval: own music bed (never reused), 10s still-image Reel, one-shot task for 12:30pm Sun 20 (17:30 UTC) to Instagram and Facebook, TikTok photo post for about 12:30pm Sun 20 (JPEG + caption to her Sat 19 morning), 12:45pm check the TikTok went up once.
 - Draft sent to Sahiba Fri 18 Dec morning.
+
+## Approved Fri 18 Dec ("approved")
+- Own music bed (electric piano, plucked bass, brushed drums, tambourine), `build/music/bed-raw.mp3`, Drive `December 20`; never reused. Scribe transcript empty (instrumental); spectrogram a steady transient rhythm from 0s, no sustained vowels. Nobody in this session can hear it.
+- `cheat-sheet-report-instagram.mp4`: 10.00s, 1080x1920, 30fps, trimmed from 1.0s, BED_DB 2.6, limiter 0.63 → -13.8 LUFS / -3.7 dBFS (a hotter limiter overshot 0 dBFS after AAC on this bed).
+- TikTok: the JPEG + `build/caption.txt` go to Sahiba Sat 19 morning for about 12:30pm Sun 20.
