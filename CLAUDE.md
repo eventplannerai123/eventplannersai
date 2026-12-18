@@ -108,6 +108,8 @@ She asked for this twice, so it is a rule, not a preference.
 
 - **SEND HER A DRAFT FIRST, ALWAYS** (her instruction, 2026-12-07: "send me a draft first always moving forward"). When a piece needs her words or her facts (answers, lists, captions in her voice, anything the guide asks her to "send CC"), write a draft and send that for her to edit or approve. Never ask her to write it from a blank page. The draft is a starting point only: it never states a true moment or quote as hers until she approves it.
 
+- **EVERY INSTRUCTION COMES WITH ITS OWN FILE AND CAPTION IN THE SAME MESSAGE** (her instruction, 2026-12-18: "give me the file and the caption with each instruction"). When the step is "post / schedule this", attach the file and paste the caption in that same message, in a code block, every time, even if it was sent earlier. One step per message, and no step that points back to an earlier message for its file or caption. Also: **move slower**: one step, wait for her, then the next (her words, same day).
+
 - **End with a clear action list** — hers separated from this session's, with
   dates, **when there is genuinely more than one thing outstanding and she has
   asked for the picture.** Otherwise the last block is one line.
