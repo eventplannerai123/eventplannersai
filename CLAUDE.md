@@ -110,6 +110,8 @@ She asked for this twice, so it is a rule, not a preference.
 
 - **EVERY INSTRUCTION COMES WITH ITS OWN FILE AND CAPTION IN THE SAME MESSAGE** (her instruction, 2026-12-18: "give me the file and the caption with each instruction"). When the step is "post / schedule this", attach the file and paste the caption in that same message, in a code block, every time, even if it was sent earlier. One step per message, and no step that points back to an earlier message for its file or caption. Also: **move slower**: one step, wait for her, then the next (her words, same day).
 
+- **NEVER USE HER NAME IN POSTS OR CAPTIONS** (guide, Dec 18, feelings-carousel rule). The "my year in events" carousel (last week of December) waits until she says; its plan and draft slides are in `posts/2026-12-28-my-year-in-events/README.md`.
+
 - **End with a clear action list** — hers separated from this session's, with
   dates, **when there is genuinely more than one thing outstanding and she has
   asked for the picture.** Otherwise the last block is one line.

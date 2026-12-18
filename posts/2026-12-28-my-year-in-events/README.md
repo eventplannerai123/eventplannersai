@@ -1,0 +1,14 @@
+# "My year in events" carousel (last week of December) — NOT STARTED, paused by Sahiba Fri 18 Dec ("we'll do this when the time comes")
+
+Guide rule (Dec 18, "Feelings carousels with an AI ending"): 10 slides, built only from moments she approves; a slide-number hook in the caption; the last slide is the AI tie-in pointing to the Tuesday and Thursday AI Fix; the caption ends with the share line and the follow line ("New here? 17 years in events. I show planners the AI shortcuts that give their evenings back."). **Never use her name in posts or captions.**
+
+Plan: slide 1 cover with a slide-number hook; slides 2–9 real moments from this year; slide 10 the AI tie-in. Then ask her one question at a time for the remaining moments (slides 7–9), with a draft each (draft-first rule); no employers, venues, clients or names.
+
+## Draft slides 2–6 from the content bank (shown to her Fri 18 Dec, NOT yet approved)
+2. At a conference in October, breakfast was scrambled eggs held in a chafing dish. They were runny. Nobody complained to me. They just remembered the food was bad. (bank 25)
+3. Two weeks later, at a different event: runny eggs again. My fix now: order a frittata or quiche. Both hold in a chafing dish for the whole service. (bank 32)
+4. Every conference has the dry sandwich lunch. The filling never reaches the edges. (bank 26)
+5. A line of guests at the reception, and one plate left on the station. Every event needs one person who owns the food and calls the kitchen when a station is half full, not empty. (bank 38)
+6. I told them exactly which entrance to use. They still went to the wrong one. (bank 16)
+
+When she is ready: send these five again for approval, then ask question one for slide 7.
