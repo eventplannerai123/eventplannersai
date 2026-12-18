@@ -11,3 +11,4 @@ Built exactly as the guide's Tue 22 block is written (approved by Sahiba Dec 17)
 - Not posted from here: Sahiba schedules the Instagram Reel in the app (AI Fix rule); Facebook task fires 6:30pm and posts nothing if her Instagram post already cross-posted.
 - Send to Sahiba Mon 21 morning; after she approves, the TikTok photo post is hers.
 - Approved by Sahiba Fri 18 Dec, with one edit: "Industry" capitalised in caption line 1 (done). Slides and Reel already had it capitalised.
+- Fixed on Fri 18 Dec: the word-by-word caption on slide 1 now reads "Industry best" (was lowercase).
