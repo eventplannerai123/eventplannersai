@@ -3,7 +3,7 @@
 Built exactly as the guide's Tue 22 block is written (approved by Sahiba Dec 17). **No slide wording changed**: every line is the guide's, checked against ADA.gov and the court case. `make_reel.py` asserts that free admission for aides says "industry best practice" and that "the law" appears nowhere.
 
 - Instagram: `ai-fix-5-instagram.mp4`, 67.3s, 1080x1920, 30fps, -13.9 LUFS / -1.7 dBFS peak. Opening slide, six two-column slides (left "What planners assume", right "What's actually true"), one prompt slide. Eryn (eleven_v4, one take) reads each pair, 1.12x, word-by-word captions.
-- TikTok: `tiktok-slides/2026-12-22-ai-fix-5-tiktok-1.jpg` ... `-8.jpg` (the same eight slides, no caption pill), a photo post for about 12:30pm Tue 22.
+- TikTok: `slides/2026-12-22-ai-fix-5-tiktok-1.jpg` ... `-8.jpg` (the same eight slides, no caption pill), a photo post for about 12:30pm Tue 22.
 - Caption (Instagram and TikTok): `build/caption.txt`, from the guide, five hashtags.
 - Voiceover opens on the guide's opening-slide line; the pair labels ("Planners assume:", "Actually,") and the closing three sentences ("Then check your own event plan with this prompt. It's general information, not legal advice. Save this for your next event plan.") are CC's.
 - **Length: the guide says about 25 seconds, but reading all six pairs word for word is about 67 seconds** (149 words of slide text alone, about 48s at Eryn's pace). Built to the wording rule, not the length; shortening means dropping words from a checked line.

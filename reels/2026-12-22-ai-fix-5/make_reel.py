@@ -194,7 +194,7 @@ def render():
 
 
 def jpegs():
-    d = os.path.join(HERE, "tiktok-slides")
+    d = os.path.join(HERE, "slides")
     os.makedirs(d, exist_ok=True)
     for i, im in enumerate(slides(), 1):
         im.save(os.path.join(d, f"2026-12-22-ai-fix-5-tiktok-{i}.jpg"), quality=95)
