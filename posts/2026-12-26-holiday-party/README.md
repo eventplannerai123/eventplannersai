@@ -1,0 +1,6 @@
+# Sat 26 Dec — planner-life image Reel (6:30pm): "What my family thinks I do at the holiday party vs what I actually do."
+
+Two columns (left "What my family thinks", right "What I'm actually doing"), six pairs from the guide's Sat 26 block, last pair highlighted. Same layout as Sat 19. No names, no CTA words, no employer. Caption is the guide's (`build/caption.txt`): ends on the share line and the new follow line; never her name.
+
+- DRAFT built Thu 24 Dec; held until Sat 26 morning (send-in-the-morning rule), when it goes to Sahiba for edits.
+- After approval: own music bed (never reused), 10s cut at about -14 LUFS, one-shot task for 6:30pm Sat 26 (23:30 UTC) to Instagram and Facebook, TikTok photo post (the JPEG + caption) for about 12:30pm Sat 26, 7pm check it's live.
