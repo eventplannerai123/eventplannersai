@@ -21,7 +21,7 @@ TITLE = "What my family thinks\nI do at the holiday party\nvs what I actually do
 LEFT_HEAD, RIGHT_HEAD = "What my family thinks", "What I\u2019m actually doing"
 ROWS = [
     ("Enjoying the party.", "Counting the chairs."),
-    ("Catching up with my cousins.", "Clocking where the exits are."),
+    ("Mingling with the executives.", "Clocking where the exits are."),
     ("Getting a plate.", "Fixing the buffet line."),
     ("Relaxing on the couch.", "Timing how long the food sat out."),
     ("Helping in the kitchen.", "Quietly running the whole timeline."),
