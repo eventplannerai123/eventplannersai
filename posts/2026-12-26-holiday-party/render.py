@@ -7,7 +7,7 @@ IMG = os.path.join(HERE, "slides", "holiday-party.jpg")
 RAW = os.path.join(HERE, "build", "music", "bed-raw.mp3")
 W, H, FPS, HOLD = 1080, 1920, 30, 10.0
 START = float(os.environ.get("START", "1.0"))
-BED_DB = float(os.environ.get("BED_DB", "0"))
+BED_DB = float(os.environ.get("BED_DB", "-1.6"))
 out = os.path.join(HERE, "holiday-party-instagram.mp4")
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-t", f"{HOLD:.3f}", "-i", IMG,
                 "-ss", f"{START}", "-t", f"{HOLD:.3f}", "-i", RAW, "-filter_complex",
