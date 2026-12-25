@@ -152,3 +152,6 @@ venue: notes from four places (run-of-show margins, texts, a voice memo, emails)
 `main()` asserts: 40 responses (22%), ratings 19/14/4/2/1 so the average is exactly 4.2, 34 yes / 4 maybe / 2 no (85%), best part
 15/12/8/5, one thing to improve 11/9/8/6/6, and that every free-text answer matches exactly one improvement category. The notes carry
 the same facts (registration line, cold room, Wi-Fi drops, 12 vegetarian meals short) and no number that contradicts the survey.
+
+## This Year's Events (THE AI FIX, Tue 29 Dec)
+`this_year_events.py` writes `this_year_events.csv`: ten generic events (no names, venues or clients), dates in 2026 and guest counts; every count is asserted in code (1,360 guests, fall conference the largest at 300, all weekdays, no shared dates, and at least one pair of events whose standard deadlines fall in the same week so the prompt's "flag any two deadlines in the same week" has something to find). Drive converts the CSV to a Google Sheet in `December 29` (folder `1WzdBWdXI3aXS0Ou3x2XfijhhsdCJMdr1`; sheet `1ls8X0A5Hcc4AV0-V3r0h0Cd0YqlajmruCSWl63wBs8E`, created Fri 25 Dec).
