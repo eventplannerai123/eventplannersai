@@ -18,3 +18,5 @@ When she is ready: send these five again for approval, then ask question one for
 - **Ambulance slide made singular:** "The moment that scared me most had an ambulance in it. Everything else is small change." (bank 39; now slide 6, her edit not yet confirmed as approved wording).
 - Three moments still needed for slides 7-9, one question at a time, draft each. Draft offered for slide 7: bank 20, the 5% with no name on it.
 - **Slide 7 draft, her edit:** "Every budget I wrote this year had 5% set aside for contingency. It only got used once." (bank 20; awaiting her approval.)
+- She moved on from slide 7 to "write something about rain" without a separate yes; treat 7 as accepted unless she says otherwise (the whole carousel is shown to her for approval before it posts).
+- **Slide 8 draft (bank 21):** "Everyone has a rain plan. Almost nobody has priced one." (awaiting her answer; asked whether it is true for this year.)
