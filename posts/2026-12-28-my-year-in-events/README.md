@@ -12,3 +12,8 @@ Plan: slide 1 cover with a slide-number hook; slides 2–9 real moments from thi
 6. I told them exactly which entrance to use. They still went to the wrong one. (bank 16)
 
 When she is ready: send these five again for approval, then ask question one for slide 7.
+
+## Her edits, Sat 26 Dec
+- **Slide 4 (dry sandwich) taken out.** Approved moments now run: 2 runny eggs, 3 runny eggs again, 4 one plate left, 5 wrong entrance (unchanged wording otherwise).
+- **Ambulance slide made singular:** "The moment that scared me most had an ambulance in it. Everything else is small change." (bank 39; now slide 6, her edit not yet confirmed as approved wording).
+- Three moments still needed for slides 7-9, one question at a time, draft each. Draft offered for slide 7: bank 20, the 5% with no name on it.
