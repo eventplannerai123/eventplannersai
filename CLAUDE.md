@@ -2284,3 +2284,11 @@ board ids, the Drive folder, the schedule CSV. The parts that govern:
   explicitly and let `alimiter` (with `level=0`) catch the peaks. Still take
   the first-pass measurement — it is what the gain is computed from. Always
   confirm by measuring the finished export.
+
+## January AI remakes: week 1 built Sat 26 Dec (her instruction, 2026-12-26)
+
+Twelve old AI posts rebuilt in the new format, Mon/Tue/Thu 6:30pm from Mon 4 Jan; the schedule is in the guide's current plan ("January AI remakes"). Week 1 is built, both cuts each, from her existing recordings in Drive (not in the repo), in `reels/2027-01-04-ai-remake-vendor-arrivals`, `reels/2027-01-05-ai-remake-deposit-tracker`, `reels/2027-01-07-ai-remake-real-price`; mp4s are in Drive `January` (`1zUyOEzoALPa9VVJhsxbCda1xoRVgRptK`) day folders January 4/5/7.
+
+- **Send each to her the morning before it posts** (Sun 3 Jan, Mon 4 Jan, Wed 6 Jan), one at a time, with file and caption in the same message. After approval: one-shot 6:30pm task for Instagram + Facebook, TikTok file + caption to her the same moment (run `tools/handover.py`).
+- Nothing in the three has been shown to her yet. Mon 4's subject is close to the Dec 4 vendor-arrivals Reel; the Thu 7 title says $261 (with the optional linen upgrade; $253.40 without) and both figures are in the caption.
+- Weeks 2-4: build the next week's three on the Sunday recap.
