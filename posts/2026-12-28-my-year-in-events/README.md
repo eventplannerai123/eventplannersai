@@ -22,3 +22,5 @@ When she is ready: send these five again for approval, then ask question one for
 - **Slide 8 draft (bank 21):** "Everyone has a rain plan. Almost nobody has priced one." (awaiting her answer; asked whether it is true for this year.)
 - **Slide 7 APPROVED by her ("approved", Sat 26 Dec):** "Every budget I wrote this year had 5% set aside for contingency. It only got used once."
 - **Slide 8 rewritten to her words:** "This year I had to go to a rain plan. It was decided from the start." (awaiting approval.)
+- **Slide 8 APPROVED by her ("yes", Sat 26 Dec):** "This year I had to go to a rain plan. It was decided from the start."
+- **Slide 9 draft (bank 31):** "If you don't define success before the event, you can't prove it after." (awaiting her answer; no employer named.)
