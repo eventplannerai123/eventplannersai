@@ -2292,3 +2292,7 @@ Twelve old AI posts rebuilt in the new format, Mon/Tue/Thu 6:30pm from Mon 4 Jan
 - **Send each to her the morning before it posts** (Sun 3 Jan, Mon 4 Jan, Wed 6 Jan), one at a time, with file and caption in the same message. After approval: one-shot 6:30pm task for Instagram + Facebook, TikTok file + caption to her the same moment (run `tools/handover.py`).
 - Nothing in the three has been shown to her yet. Mon 4's subject is close to the Dec 4 vendor-arrivals Reel; the Thu 7 title says $261 (with the optional linen upgrade; $253.40 without) and both figures are in the caption.
 - Weeks 2-4: build the next week's three on the Sunday recap.
+
+## New content rule, Dec 26 (guide, current plan, "Format bank")
+
+Stop reusing the runny eggs, wrong entrance, one plate left and ambulance stories (the Wed 30 Wrapped carousel already uses them and stays as approved). New ideas start from what other event accounts are posting about (family drama, last-minute changes, the always-on planner, behind-the-scenes POV): copy the format, never the wording, and use only what she confirms she has lived. Keep it mostly generic events (corporate, conferences, galas, parties); a wedding post only once in a while. The "Actually…" carousel (`posts/2027-01-06-actually-carousel`, Wed 6 Jan 6:30pm) is built; send it Tue 5 Jan morning.
