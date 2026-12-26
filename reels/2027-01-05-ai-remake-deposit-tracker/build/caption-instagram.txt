@@ -1,0 +1,19 @@
+Nine vendors still owed money. See every payment, in date order, with 1 prompt.
+
+Use this when your deposits and balances are scattered across one sheet and you need to know what is due next.
+
+1. Open ChatGPT or Claude.
+2. Upload your vendor payment sheet.
+3. Paste this prompt:
+
+AI Prompt: "Here's my vendor payment sheet for the [event date] event. Today is [today's date]. List every payment still owed in date order, working out the real date for anything tied to the event date. Flag anything due in the next 30 days, total what's been paid and what's still owed, and tell me which balances could still change."
+
+4. Read the totals and the date order, then check every amount against your sheet.
+
+The vendor payment tracker is linked in my bio.
+
+Save this for the next time a balance sneaks up on you.
+
+New here? 17 years in events. I show planners the AI shortcuts that give their evenings back.
+
+#aiforeventplanners #eventprofs #eventplanningtips #eventplanner

@@ -1,0 +1,12 @@
+Stop adding up venue fees by hand. Find every fee outside the per-person rate in 1 prompt.
+
+1. Open ChatGPT or Claude.
+2. Upload the venue proposal.
+3. Paste this prompt: "Here's a venue proposal for a 180-guest holiday gala. The headline rate is $185 per person. Find every fee that isn't in that rate: anything charged per guest, per hour, per bar, as a percentage, or only if something happens (overtime, a cake, coat check). Put them in a table with the page each one is on, then give me the real cost per person and the real total before tax."
+4. Check every fee against the page it names.
+
+The real number was $261 a person with the optional linen upgrade, $253.40 without. Save this for your next venue proposal.
+
+New here? 17 years in events. I show planners the AI shortcuts that give their evenings back.
+
+#aiforeventplanners #eventprofs #eventplanningtips #eventplanner
