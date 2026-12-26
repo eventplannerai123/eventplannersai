@@ -21,3 +21,4 @@ When she is ready: send these five again for approval, then ask question one for
 - She moved on from slide 7 to "write something about rain" without a separate yes; treat 7 as accepted unless she says otherwise (the whole carousel is shown to her for approval before it posts).
 - **Slide 8 draft (bank 21):** "Everyone has a rain plan. Almost nobody has priced one." (awaiting her answer; asked whether it is true for this year.)
 - **Slide 7 APPROVED by her ("approved", Sat 26 Dec):** "Every budget I wrote this year had 5% set aside for contingency. It only got used once."
+- **Slide 8 rewritten to her words:** "This year I had to go to a rain plan. It was decided from the start." (awaiting approval.)
