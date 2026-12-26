@@ -24,3 +24,6 @@ When she is ready: send these five again for approval, then ask question one for
 - **Slide 8 rewritten to her words:** "This year I had to go to a rain plan. It was decided from the start." (awaiting approval.)
 - **Slide 8 APPROVED by her ("yes", Sat 26 Dec):** "This year I had to go to a rain plan. It was decided from the start."
 - **Slide 9 draft (bank 31):** "If you don't define success before the event, you can't prove it after." (awaiting her answer; no employer named.)
+- **Slide 9 APPROVED by her ("yes", Sat 26 Dec):** "If you don't define success before the event, you can't prove it after."
+- **Cover and slide 10 drafted Sat 26 Dec (awaiting her answer):** cover "My year in events, in 10 slides." + "Slide 6 is the one nobody outside events understands."; slide 10 "What AI can take off your plate: the spreadsheets, the timelines, the vendor emails. A new AI Fix every Tuesday and Thursday."
+- Final slide order: 1 cover, 2 runny eggs, 3 runny eggs again, 4 one plate left, 5 wrong entrance, 6 ambulance, 7 contingency, 8 rain plan, 9 define success, 10 AI tie-in. Build at 1080x1350 from `carousels/2026-11-28-two-emails/make_slides.py` (set H=1350), send Wed 30 morning.
