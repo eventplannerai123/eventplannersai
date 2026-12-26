@@ -17,3 +17,4 @@ When she is ready: send these five again for approval, then ask question one for
 - **Slide 4 (dry sandwich) taken out.** Approved moments now run: 2 runny eggs, 3 runny eggs again, 4 one plate left, 5 wrong entrance (unchanged wording otherwise).
 - **Ambulance slide made singular:** "The moment that scared me most had an ambulance in it. Everything else is small change." (bank 39; now slide 6, her edit not yet confirmed as approved wording).
 - Three moments still needed for slides 7-9, one question at a time, draft each. Draft offered for slide 7: bank 20, the 5% with no name on it.
+- **Slide 7 draft, her edit:** "Every budget I wrote this year had 5% set aside for contingency. It only got used once." (bank 20; awaiting her approval.)
