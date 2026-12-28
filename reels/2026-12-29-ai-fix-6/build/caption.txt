@@ -1,0 +1,13 @@
+Plan next year’s event calendar in 1 prompt.
+
+1. Open ChatGPT or Claude.
+2. Upload this year’s events with their dates and guest counts.
+3. Paste this prompt:
+“Here are the events I ran this year, with their dates and guest counts. Build next year’s event calendar: the same events on the matching dates, plus the planning deadlines for each one (venue booked, save the dates out, vendors confirmed, final headcount). Flag any two events with deadlines in the same week.”
+4. Check every date against your contracts.
+
+Save this for the last week of the year.
+
+New here? 17 years in events. I show planners the AI shortcuts that give their evenings back.
+
+#aiforeventplanners #eventprofs #eventplannerlife #eventplanner #eventindustry
