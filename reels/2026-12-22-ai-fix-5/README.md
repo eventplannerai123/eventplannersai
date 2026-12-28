@@ -12,3 +12,8 @@ Built exactly as the guide's Tue 22 block is written (approved by Sahiba Dec 17)
 - Send to Sahiba Mon 21 morning; after she approves, the TikTok photo post is hers.
 - Approved by Sahiba Fri 18 Dec, with one edit: "Industry" capitalised in caption line 1 (done). Slides and Reel already had it capitalised.
 - Fixed on Fri 18 Dec: the word-by-word caption on slide 1 now reads "Industry best" (was lowercase).
+
+## Live (Mon 28 Dec, 6:32pm Eastern)
+- Instagram: https://www.instagram.com/reel/DhgsF6dBfDl/ (id 18133043924293000, REELS, shared to feed); caption read back and matches `build/caption.txt` (published ~6:32pm; the publish call timed out client-side at 60s but had completed, found by checking the container (PUBLISHED) and the media list before any retry).
+- Facebook video post id 1202653996066778.
+- Video commit-pinned at ac2eaf0f411c8b5af6eeeca9376db2ec647456ca (2,949,987 bytes).
