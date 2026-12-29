@@ -8,3 +8,8 @@ Image Reel (`ai-fix-6-instagram.mp4`, 30.0s, 1080x1920, -13.9 LUFS, peak -1.6 dB
 - Voice: Eryn, one generation (32.7s raw, 1.12x). Longer than the guide's "about 20 seconds" because the steps are read one by one, as in AI Fix #3.
 - Caption: `build/caption.txt` (the guide's, plus the follow line).
 - Series line says "every Tuesday and Thursday"; January adds Monday remakes, so update it from Mon 4 Jan.
+
+## Live (Tue 29 Dec, 6:31pm Eastern)
+- Instagram: https://www.instagram.com/reel/DhjQw-xBto4/ (id 17963661420324158, REELS, shared to feed); caption read back and matches `build/caption.txt` character for character.
+- Facebook video post id 1567241372121733.
+- Video commit-pinned at 0b2faa41227cffea4f1092e37c43b26c7eb96002 (1,451,999 bytes).
