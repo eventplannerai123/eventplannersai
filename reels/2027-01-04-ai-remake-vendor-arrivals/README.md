@@ -26,3 +26,6 @@ Here's how to get every vendor's arrival time, worked backwards from doors, in o
 
 ## Posting plan
 Send to her Sun 3 Jan morning. Instagram 6:30pm Mon 4 Jan from a one-shot task; Facebook the same slot. TikTok cut and caption go to her the moment she approves. Check the Dec 4 vendor-arrivals Reel is not too close in subject (that one used an uploaded vendor sheet; this one is the original prompt-only timeline).
+
+## Dec 30 revision (her note: "increase the font a slight bit, mainly for the cut and paste sections")
+Heading 76→84px, body 60→66px, word-caption pill 76→84px, and the ChatGPT panels widened from 846 to 884px (right edge still at x 918), which enlarges the pasted prompt and answer text about 4-5%. Both cuts re-rendered; audio unchanged (-14.0 LUFS). Instagram 38.12s, TikTok 35.18s. Drive copies renamed `-v2`; the first uploads stay in `January 4`.

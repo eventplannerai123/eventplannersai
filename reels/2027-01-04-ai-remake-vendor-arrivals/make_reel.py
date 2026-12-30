@@ -23,6 +23,7 @@ F = lambda w, s: ImageFont.truetype(os.path.join(FONTS, f"Poppins-{w}.ttf"), s)
 K = 1                                  # panel boxes are native pixels
 M, PANEL_W = 72, 846                   # 72..918 keeps clear of the right 15%
 TOP, BOT = 235, 1209
+PANEL_X0, PANEL_PW = 34, 884   # panels a little wider for readability (her Dec 30 note: bigger cut-and-paste text); right edge stays at x 918
 PILL_TOP = 1251
 BEAT_T = (("prompt", 6.0), ("order", 10.5), ("rentals", 12.0), ("av", 14.0), ("caterer", 14.5), ("florist", 16.0), ("rule", 27.0))
 
@@ -45,7 +46,7 @@ def grab():
 
 def fit_crop(path, box, maxh):
     im = Image.open(path).convert("RGB").crop(tuple(int(v * K) for v in box))
-    s = min(PANEL_W / im.width, maxh / im.height)
+    s = min(PANEL_PW / im.width, maxh / im.height)
     return im.resize((int(im.width * s), int(im.height * s)), Image.LANCZOS)
 
 
@@ -60,7 +61,7 @@ def wrap(d, text, font, maxw):
     return out + [cur] if cur else out
 
 
-def screen(num=None, head=None, panel=None, body=None, head_px=76):
+def screen(num=None, head=None, panel=None, body=None, head_px=84):
     img = Image.new("RGB", (W, H), PURPLE)
     d = ImageDraw.Draw(img)
     hf = F("600", head_px)
@@ -70,7 +71,7 @@ def screen(num=None, head=None, panel=None, body=None, head_px=76):
     if panel is not None:
         maxh = BOT - TOP - head_h - 40
         pan = fit_crop(panel[0], panel[1], maxh)
-    bf = F("600", 60)
+    bf = F("600", 66)
     body_lines, body_h = [], 0
     if body:
         body_lines = [ln for para in body for ln in wrap(d, para, bf, PANEL_W - 80)]
@@ -90,10 +91,10 @@ def screen(num=None, head=None, panel=None, body=None, head_px=76):
     y += head_h
     if pan:
         y += 40
-        px = M + (PANEL_W - pan.width) // 2
+        px = PANEL_X0 + (PANEL_PW - pan.width) // 2
         d.rounded_rectangle([px - 12, y - 12, px + pan.width + 12, y + pan.height + 12], radius=30, fill=LAV)
         assert y + pan.height + 12 <= PILL_TOP - 30, f"panel border ends {y + pan.height + 12}"
-        assert px - 12 >= M - 12 and px + pan.width + 12 <= 918 + 12
+        assert px - 12 >= 20 and px + pan.width + 12 <= 918 + 12
         img.paste(pan, (px, y))
         y += pan.height
     if body:
@@ -205,7 +206,7 @@ def render(name):
     assert len(shots) == len(bounds) - 1
     total = bounds[-1]
     n = int(round(total * FPS))
-    cf = F("700", 76)
+    cf = F("700", 84)
     caps = chunks(wd, end)
     out = os.path.join(HERE, f"ai-remake-vendor-arrivals-{name}.mp4")
     vo = os.path.join(HERE, "build", "vo", "ig.mp3" if name == "instagram" else "tt.mp3")
