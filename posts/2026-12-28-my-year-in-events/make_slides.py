@@ -24,7 +24,7 @@ SLIDES = [
     dict(n=8, big="1", line="Rain plan I actually had to use. Decided on day one, not the morning of."),
     dict(n=9, label="Lesson of the year", head="If you don’t write down what success looks like before the event, you can’t prove it after."),
     dict(n=10, label="Next year", head="Less time in spreadsheets, more time in the room.",
-         sub="AI takes the timelines, vendor emails and budget updates. I show you how every Tuesday and Thursday."),
+         sub="I post three new AI shortcuts every week."),
 ]
 
 def wrap(d, text, font, maxw):

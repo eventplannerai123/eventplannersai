@@ -22,7 +22,7 @@ SLIDES = [
     dict(n=7, i="A contingency line in every budget.", o="\u201cWe\u2019ll figure it out if it rains.\u201d"),
     dict(n=8, i="AI drafting the vendor follow-ups.", o="Answering emails at 11pm."),
     dict(n=9, close=True, head="What would you add to the list?",
-         sub="Every Tuesday and Thursday I show you how to put the AI part to work."),
+         sub="Follow for three new AI shortcuts every week."),
 ]
 
 def wrap(d, text, font, maxw):
