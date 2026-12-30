@@ -25,8 +25,9 @@ F = lambda w, s: ImageFont.truetype(os.path.join(FONTS, f"Poppins-{w}.ttf"), s)
 CROP = "crop=1206:2144:0:478"          # native, no scale
 K = 1206 / 1080                        # 1080-space -> native
 M, PANEL_W = 72, 846                   # 72..918 keeps clear of the right 15%
-TOP, BOT = 235, 1209
-PILL_TOP = 1251
+TOP, BOT = 265, 1275
+PANEL_X0, PANEL_PW = 40, 878   # panels wider (her Dec 30 note); right edge stays at x 918
+PILL_TOP = 1305
 BEAT_T = (("sent", 3.0), ("proposal", 5.2), ("fees", 22.5), ("details", 28.0), ("bill", 32.0), ("real", 36.0))
 
 # crops in 1080-space (x0, y0, x1, y1)
@@ -47,7 +48,14 @@ def grab():
 
 def fit_crop(path, box, maxh):
     im = Image.open(path).convert("RGB").crop(tuple(int(v * K) for v in box))
-    s = min(PANEL_W / im.width, maxh / im.height)
+    # trim blank side margins so the text fills the panel (her Dec 30 note: bigger cut-outs)
+    mask = im.convert("L").point(lambda v: 255 if v < 150 else 0)
+    bb = mask.getbbox()
+    if bb:
+        left, right = max(0, bb[0] - 16), min(im.width, bb[2] + 16)
+        if right - left > im.width * 0.55:
+            im = im.crop((left, 0, right, im.height))
+    s = min(PANEL_PW / im.width, maxh / im.height)
     return im.resize((int(im.width * s), int(im.height * s)), Image.LANCZOS)
 
 
@@ -62,7 +70,7 @@ def wrap(d, text, font, maxw):
     return out + [cur] if cur else out
 
 
-def screen(num=None, head=None, panel=None, body=None, head_px=76):
+def screen(num=None, head=None, panel=None, body=None, head_px=84):
     img = Image.new("RGB", (W, H), PURPLE)
     d = ImageDraw.Draw(img)
     hf = F("600", head_px)
@@ -70,9 +78,9 @@ def screen(num=None, head=None, panel=None, body=None, head_px=76):
     head_h = max(len(head_lines) * int(head_px * 1.2), 140 if num else 0)
     pan = None
     if panel is not None:
-        maxh = BOT - TOP - head_h - 40
+        maxh = BOT - TOP - head_h - 70
         pan = fit_crop(panel[0], panel[1], maxh)
-    bf = F("600", 60)
+    bf = F("600", 66)
     body_lines, body_h = [], 0
     if body:
         body_lines = [ln for para in body for ln in wrap(d, para, bf, PANEL_W - 80)]
@@ -92,10 +100,10 @@ def screen(num=None, head=None, panel=None, body=None, head_px=76):
     y += head_h
     if pan:
         y += 40
-        px = M + (PANEL_W - pan.width) // 2
+        px = PANEL_X0 + (PANEL_PW - pan.width) // 2
         d.rounded_rectangle([px - 12, y - 12, px + pan.width + 12, y + pan.height + 12], radius=30, fill=LAV)
         assert y + pan.height + 12 <= PILL_TOP - 30, f"panel border ends {y + pan.height + 12}"
-        assert px - 12 >= M - 12 and px + pan.width + 12 <= 918 + 12
+        assert px - 12 >= 20 and px + pan.width + 12 <= 918 + 12
         img.paste(pan, (px, y))
         y += pan.height
     if body:
@@ -205,7 +213,7 @@ def render(name):
     assert len(shots) == len(bounds) - 1
     total = bounds[-1]
     n = int(round(total * FPS))
-    cf = F("700", 76)
+    cf = F("700", 84)
     caps = chunks(wd, end)
     out = os.path.join(HERE, f"ai-remake-real-price-{name}.mp4")
     vo = os.path.join(HERE, "build", "vo", "real-price-eryn.mp3")
@@ -228,7 +236,7 @@ def render(name):
             if text:
                 d = ImageDraw.Draw(im)
                 tw = d.textlength(text, font=cf)
-                x, y = (W - tw) / 2, 1265
+                x, y = (W - tw) / 2, 1319
                 d.rounded_rectangle([x - 34, y - 14, x + tw + 34, y + 104], radius=30, fill=(30, 24, 90))
                 d.text((x, y), text, font=cf, fill=WHITE)
             cache = im.tobytes(); cur = key
