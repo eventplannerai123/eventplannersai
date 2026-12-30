@@ -46,6 +46,13 @@ def grab():
 
 def fit_crop(path, box, maxh):
     im = Image.open(path).convert("RGB").crop(tuple(int(v * K) for v in box))
+    # trim blank side margins so the text fills the panel (her Dec 30 note: make the white cut-outs bigger)
+    mask = im.convert("L").point(lambda v: 255 if v < 150 else 0)
+    bb = mask.getbbox()
+    if bb:
+        left, right = max(0, bb[0] - 16), min(im.width, bb[2] + 16)
+        if right - left > im.width * 0.55:
+            im = im.crop((left, 0, right, im.height))
     s = min(PANEL_PW / im.width, maxh / im.height)
     return im.resize((int(im.width * s), int(im.height * s)), Image.LANCZOS)
 

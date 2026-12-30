@@ -29,3 +29,4 @@ Send to her Sun 3 Jan morning. Instagram 6:30pm Mon 4 Jan from a one-shot task; 
 
 ## Dec 30 revision (her note: "increase the font a slight bit, mainly for the cut and paste sections")
 Heading 76→84px, body 60→66px, word-caption pill 76→84px, and the ChatGPT panels widened from 846 to 884px (right edge still at x 918), which enlarges the pasted prompt and answer text about 4-5%. Both cuts re-rendered; audio unchanged (-14.0 LUFS). Instagram 38.12s, TikTok 35.18s. Drive copies renamed `-v2`; the first uploads stay in `January 4`.
+- Second pass (same day, "the white cut-outs can be bigger"): blank side margins trimmed from each ChatGPT crop so the text fills the panel; the pasted-prompt panel is about 15% larger. The answer panels (full-width paragraphs) are limited by the width inside the right-15% safe zone, so they grew only slightly. Drive copies `-v3`.
