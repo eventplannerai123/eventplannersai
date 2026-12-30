@@ -2296,3 +2296,6 @@ Twelve old AI posts rebuilt in the new format, Mon/Tue/Thu 6:30pm from Mon 4 Jan
 ## New content rule, Dec 26 (guide, current plan, "Format bank")
 
 Stop reusing the runny eggs, wrong entrance, one plate left and ambulance stories (the Wed 30 Wrapped carousel already uses them and stays as approved). New ideas start from what other event accounts are posting about (family drama, last-minute changes, the always-on planner, behind-the-scenes POV): copy the format, never the wording, and use only what she confirms she has lived. Keep it mostly generic events (corporate, conferences, galas, parties); a wedding post only once in a while. The "Actually…" carousel (`posts/2027-01-06-actually-carousel`, Wed 6 Jan 6:30pm) is built; send it Tue 5 Jan morning.
+
+## Jan 1-3 plan (her instruction, 2026-12-30)
+Fri 1 Jan: no post, no TikTok, no test Reel (New Year's Day). **Sat 2 Jan 6:30pm: "Planning an event, then vs now (with AI): 6 tasks."** two-column image Reel, format Then vs now, content type identity/relatable; draft built in `posts/2027-01-02-then-vs-now` (six generic pairs, first is her receipts example); send Fri 1 morning, then bed + 10s cut + 6:30pm one-shot task + TikTok photo post (~12:30pm Sat 2). Sun 3 Jan: no post; she asks for the weekly recap, which also moves December into its archive. The guide's Fri 1 to Sun 3 blocks are written (Dec 30).
