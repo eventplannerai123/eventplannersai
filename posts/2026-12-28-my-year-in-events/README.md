@@ -28,3 +28,10 @@ When she is ready: send these five again for approval, then ask question one for
 - **Cover and slide 10 drafted Sat 26 Dec (awaiting her answer):** cover "My year in events, in 10 slides." + "Slide 6 is the one nobody outside events understands."; slide 10 "What AI can take off your plate: the spreadsheets, the timelines, the vendor emails. A new AI Fix every Tuesday and Thursday."
 - Final slide order: 1 cover, 2 runny eggs, 3 runny eggs again, 4 one plate left, 5 wrong entrance, 6 ambulance, 7 contingency, 8 rain plan, 9 define success, 10 AI tie-in. Build at 1080x1350 from `carousels/2026-11-28-two-emails/make_slides.py` (set H=1350), send Wed 30 morning.
 - **Sat 26 Dec: switched to her "Wrapped" version** (big number, one line under it; cover "My year in events, Wrapped."). She kept the four lines that go beyond what she had said. Built: `make_slides.py` -> `slides/2026-12-30-my-year-wrapped-1..10.jpg` (1080x1350), `build/caption.txt` (guide caption plus the slide-6 hook line). Send Wed 30 morning for approval; after approval 6:30pm Instagram carousel + Facebook from a one-shot task, TikTok photo post she schedules about 12:30pm.
+
+## Live (Wed 30 Dec 2026, 6:31pm Eastern)
+
+- Instagram carousel (10 slides, CAROUSEL_ALBUM): https://www.instagram.com/p/Dhl1nnXIdvu/ (media id 17991787791103592). Caption read back matches caption.txt character for character.
+- Facebook multi-photo post (10 photos): post id 1233196746554445_122129393703449533.
+- Slides pinned at commit `a41e0dd0423edf3f763bd8caa5cb837d7975a125`. Slide 10 was changed the same morning to her new wording ("I post three new AI shortcuts every week.") before posting; her TikTok photo post was scheduled earlier and she was sent the new slide 10 to swap in.
+- Facebook was posted with `FACEBOOK_CREATE_MULTI_PHOTO_POST` (uploads unpublished photos then one /feed post).
