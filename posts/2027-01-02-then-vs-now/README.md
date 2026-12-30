@@ -1,0 +1,5 @@
+# Sat 2 Jan 2027, 6:30pm — "Planning an event, then vs now (with AI): 6 tasks."
+
+**Format: Then vs now** (Format bank item 6). **Content type: identity / relatable.** Two-column image Reel like Sat 19 and Sat 26. DRAFT built Wed 30 Dec; six pairs are CC's draft of generic planner tasks for her to edit (first pair is her example): taping receipts / photographing receipts; copying vendor dates / contracts to due dates; run of show from scratch / first draft; retyping the guest list / one list reformatted; chasing vendors / follow-ups at once; rebuilding last year's budget / uploading it with increases flagged. Last pair highlighted.
+Caption `build/caption.txt`: title with a number, "Which one did you leave behind first?", share line, follow line, five hashtags. No names.
+Send Fri 1 Jan morning (New Year's Day; Fri has no post and no test Reel). After approval: own bed (never reused), 10s cut ~-14 LUFS, 6:30pm Sat 2 one-shot task for Instagram + Facebook, TikTok photo post she schedules about 12:30pm Sat 2.
