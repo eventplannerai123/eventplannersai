@@ -110,6 +110,8 @@ She asked for this twice, so it is a rule, not a preference.
 
 - **EVERY INSTRUCTION COMES WITH ITS OWN FILE AND CAPTION IN THE SAME MESSAGE** (her instruction, 2026-12-18: "give me the file and the caption with each instruction"). When the step is "post / schedule this", attach the file and paste the caption in that same message, in a code block, every time, even if it was sent earlier. One step per message, and no step that points back to an earlier message for its file or caption. Also: **move slower**: one step, wait for her, then the next (her words, same day).
 
+- **THE CAPTION GOES IN ITS OWN CODE BLOCK IN THE CHAT MESSAGE, ALWAYS** (her instruction, 2026-12-31: "make sure the caption is always in a copy bubble"). A caption written into the `SendUserFile` caption field shows as plain text with no copy button. Put the files in `SendUserFile` with a one-line instruction, then the caption alone in a fenced code block in the reply text itself, no label inside the block.
+
 - **NEVER USE HER NAME IN POSTS OR CAPTIONS** (guide, Dec 18, feelings-carousel rule). The "my year in events" carousel (last week of December) waits until she says; its plan and draft slides are in `posts/2026-12-28-my-year-in-events/README.md`.
 
 - **End with a clear action list** — hers separated from this session's, with
