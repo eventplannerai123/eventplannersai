@@ -23,3 +23,6 @@ Remake of the Nov 3 deposit-tracker Reel (132 reach). The month's first selling 
 - Panel area y 235-1209, caption pill y 1265, everything inside x 72-918 (asserted in `make_reel.py`).
 - Overlap: the Dec 15 AI Fix #3 (vendor payments, tracker linked in bio) is a close cousin; this one starts from a sheet upload, not contracts.
 - Build: `AIFIX_SRC=<recording> python3.13 make_reel.py --grab [instagram|tiktok]`.
+
+## Panel check (Fri 1 Jan)
+Frames checked after the Dec 30 re-render: panels are centred between the top safe zone and the caption pill, and the before-and-after opening fills the width like Mon 4. The long prompt panel is height-limited, so it is narrower (about 600px) than the 884px width used for short panels; it can't grow without crowding the caption pill. Everything stays left of x 918.

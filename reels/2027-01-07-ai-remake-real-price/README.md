@@ -36,3 +36,6 @@ Instagram opens "They said $185 a person. 6 pages of fine print, 1 hour adding u
 - The "1 hour" / "2 minutes" on the opening screen are illustrative, like the guide's other before-and-after lines; the recording's answer arrived in about 30 seconds.
 - No ad in any frame used: every panel is a still checked whole (`beats` as grabbed, whole-frame), and the exports are built only from those stills plus drawn cards. Bottom of every crop is above y=1500 (1080-space), clear of the input bar and the scroll button.
 - Panel crops: dialogue panels keep the Dec 9 "slightly larger" rule (TOP 235 / BOT 1209, caption pill y 1251, everything inside x 72-918).
+
+## Panel check (Fri 1 Jan)
+Frames checked after the Dec 30 re-render: panels are centred between the top safe zone and the caption pill, and the before-and-after opening fills the width like Mon 4. The long prompt panel is height-limited, so it is narrower (about 600px) than the 884px width used for short panels; it can't grow without crowding the caption pill. Everything stays left of x 918.
