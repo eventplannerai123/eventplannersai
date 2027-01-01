@@ -329,6 +329,8 @@ information.
 
 **RE-CHECKED THU 17 DEC 2026: STAY ON MAX.** Her usage screen read **13% of the weekly limit at day 7 of 7** (resets Fri 2:00 AM): Claude Code 8%, Chats 1%, Cowork 4% (the Miami watch is gone). Down from 19% on Thu 10 Dec, which carried the job-application work. Pro is about a fifth of Max, so 13% is roughly two thirds of a Pro week, too tight for the Pro rule (well under 10%). The weekly check task (`trig_01R6r7gVsh4sKiaemGQLG3pb`, Thu 9:41am) stays. Do not re-ask off these figures.
 
+**CHECKED FRI 1 JAN 2027 (screenshot sent after the reset, so not a reading of the week just ended): 0% of the weekly limit at day 1 of 7, resets Jan 8 2:00 AM.** Holiday usage counts half toward limits until Jan 3. It cannot answer the Pro question; the Thu 31 Dec check found no reading before the reset. Ask for the next screenshot on Thu 7 Jan (day 7 of 7), after the holiday 2x ends, and compare then. Stay on Max until then.
+
 **Usage split, Mon 7 Dec 2026:** of the 12%, Claude Code (this session) was 38%, Chats 4% and **Cowork 58%**. The only active Cowork tasks were the weekly content recap and a **daily "Miami Dec-Feb rental price watch" (7:47pm, on her laptop)**, which she **paused and deleted** that day as the likely heavy one. Restarting this session weekly would not help much (it is about 5% of the week). A reminder (`send_later`) fires Thu 10 Dec 8:15am to ask for a fresh usage screenshot and re-answer the Pro question. Do not re-create the rental watch unless she asks.
 
 ## The travel week, as she revised it twice on 2026-10-25
